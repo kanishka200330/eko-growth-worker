@@ -1,0 +1,1070 @@
+id,pid,day,kind,priority,reason,card,status
+1,P0039,182,fraud_review,high,"39% of money transfers at night; avg transfer ₹6,010 (0.9x own history), count 1.0x","PARTNER: P0039 | urban | Darbhanga, Bihar | language: Hindi | partner for 804 days
+STATUS: growing; earnings last 7d ₹730, last 28d ₹3,096 (prev 28d ₹2,935, change +5%); tier median 28d ₹1,632
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 4%; insufficient balance 1%; biometric 0%
+RISK: night money-transfer share 39%; transfer value vs own history 0.9x
+TICKETS: none
+DIAGNOSIS: fraud_risk (confidence 0.85, rules); 39% of money transfers at night; avg transfer ₹6,010 (0.9x own history), count 1.0x",open
+2,P0058,182,grievance,high,open complaint: commission not received,"PARTNER: P0058 | semi_urban | Rewa, Madhya Pradesh | language: Hindi | partner for 1055 days
+STATUS: stable; earnings last 7d ₹634, last 28d ₹2,742 (prev 28d ₹3,276, change -16%); tier median 28d ₹1,799
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 7%; insufficient balance 1%; biometric 2%
+RISK: night money-transfer share 4%; transfer value vs own history 0.9x
+TICKETS: commission_not_received
+DIAGNOSIS: grievance (confidence 0.90, rules); open complaint: commission not received",closed
+3,P0081,182,grievance,high,open complaint: commission not received,"PARTNER: P0081 | rural | Jaipur, Rajasthan | language: Hindi | partner for 813 days
+STATUS: underperforming; earnings last 7d ₹130, last 28d ₹513 (prev 28d ₹625, change -18%); tier median 28d ₹1,882
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 5%; insufficient balance 4%; biometric 3%
+RISK: night money-transfer share 0%; transfer value vs own history 1.1x
+TICKETS: commission_not_received
+DIAGNOSIS: grievance (confidence 0.90, rules); open complaint: commission not received",closed
+4,P0140,182,grievance,high,open complaint: commission not received,"PARTNER: P0140 | urban | Jaipur, Rajasthan | language: Hindi | partner for 253 days
+STATUS: stable; earnings last 7d ₹340, last 28d ₹1,542 (prev 28d ₹1,800, change -14%); tier median 28d ₹1,632
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 6%; insufficient balance 1%; biometric 4%
+RISK: night money-transfer share 4%; transfer value vs own history 1.1x
+TICKETS: commission_not_received
+DIAGNOSIS: grievance (confidence 0.90, rules); open complaint: commission not received",closed
+5,P0153,182,fraud_review,high,"43% of money transfers at night; avg transfer ₹6,724 (1.1x own history), count 1.4x","PARTNER: P0153 | semi_urban | Muzaffarpur, Bihar | language: Hindi | partner for 367 days
+STATUS: stable; earnings last 7d ₹1,560, last 28d ₹6,044 (prev 28d ₹6,351, change -5%); tier median 28d ₹1,799
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 4%; insufficient balance 1%; biometric 1%
+RISK: night money-transfer share 43%; transfer value vs own history 1.1x
+TICKETS: none
+DIAGNOSIS: fraud_risk (confidence 0.85, rules); 43% of money transfers at night; avg transfer ₹6,724 (1.1x own history), count 1.4x",open
+6,P0186,182,fraud_review,high,"38% of money transfers at night; avg transfer ₹6,607 (1.0x own history), count 1.5x","PARTNER: P0186 | rural | Bikaner, Rajasthan | language: Hindi | partner for 250 days
+STATUS: stable; earnings last 7d ₹964, last 28d ₹4,008 (prev 28d ₹4,025, change -0%); tier median 28d ₹1,882
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 5%; insufficient balance 1%; biometric 4%
+RISK: night money-transfer share 38%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: fraud_risk (confidence 0.85, rules); 38% of money transfers at night; avg transfer ₹6,607 (1.0x own history), count 1.5x",open
+7,P0202,182,fraud_review,high,"42% of money transfers at night; avg transfer ₹6,543 (1.5x own history), count 2.0x","PARTNER: P0202 | semi_urban | Varanasi, Uttar Pradesh | language: Hindi | partner for 642 days
+STATUS: growing; earnings last 7d ₹1,158, last 28d ₹4,692 (prev 28d ₹3,512, change +34%); tier median 28d ₹1,799
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 5%; insufficient balance 2%; biometric 1%
+RISK: night money-transfer share 42%; transfer value vs own history 1.5x
+TICKETS: none
+DIAGNOSIS: fraud_risk (confidence 0.85, rules); 42% of money transfers at night; avg transfer ₹6,543 (1.5x own history), count 2.0x",open
+8,P0203,182,fraud_review,high,"38% of money transfers at night; avg transfer ₹6,718 (1.0x own history), count 1.2x","PARTNER: P0203 | semi_urban | Bikaner, Rajasthan | language: Hindi | partner for 979 days
+STATUS: stable; earnings last 7d ₹1,129, last 28d ₹4,440 (prev 28d ₹4,243, change +5%); tier median 28d ₹1,799
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 6%; insufficient balance 2%; biometric 5%
+RISK: night money-transfer share 38%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: fraud_risk (confidence 0.85, rules); 38% of money transfers at night; avg transfer ₹6,718 (1.0x own history), count 1.2x",open
+9,P0209,182,fraud_review,high,"32% of money transfers at night; avg transfer ₹5,992 (1.0x own history), count 1.2x","PARTNER: P0209 | urban | Varanasi, Uttar Pradesh | language: Hindi | partner for 870 days
+STATUS: stable; earnings last 7d ₹972, last 28d ₹4,022 (prev 28d ₹4,224, change -5%); tier median 28d ₹1,632
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 3%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 32%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: fraud_risk (confidence 0.85, rules); 32% of money transfers at night; avg transfer ₹5,992 (1.0x own history), count 1.2x",open
+10,P0224,182,grievance,high,open complaint: commission not received,"PARTNER: P0224 | semi_urban | Gaya, Bihar | language: Hindi | partner for 557 days
+STATUS: stable; earnings last 7d ₹410, last 28d ₹1,832 (prev 28d ₹1,856, change -1%); tier median 28d ₹1,799
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 4%; insufficient balance 1%; biometric 2%
+RISK: night money-transfer share 3%; transfer value vs own history 1.0x
+TICKETS: commission_not_received
+DIAGNOSIS: grievance (confidence 0.90, rules); open complaint: commission not received",closed
+11,P0369,182,fraud_review,high,"44% of money transfers at night; avg transfer ₹6,672 (1.3x own history), count 2.0x","PARTNER: P0369 | urban | Latur, Maharashtra | language: Marathi | partner for 993 days
+STATUS: growing; earnings last 7d ₹1,476, last 28d ₹5,396 (prev 28d ₹3,680, change +47%); tier median 28d ₹1,632
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 5%; insufficient balance 1%; biometric 3%
+RISK: night money-transfer share 44%; transfer value vs own history 1.3x
+TICKETS: none
+DIAGNOSIS: fraud_risk (confidence 0.85, rules); 44% of money transfers at night; avg transfer ₹6,672 (1.3x own history), count 2.0x",open
+12,P0378,182,fraud_review,high,"40% of money transfers at night; avg transfer ₹7,008 (1.1x own history), count 1.1x","PARTNER: P0378 | semi_urban | Gaya, Bihar | language: Hindi | partner for 780 days
+STATUS: growing; earnings last 7d ₹1,026, last 28d ₹4,133 (prev 28d ₹3,724, change +11%); tier median 28d ₹1,799
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 5%; insufficient balance 1%; biometric 2%
+RISK: night money-transfer share 40%; transfer value vs own history 1.1x
+TICKETS: none
+DIAGNOSIS: fraud_risk (confidence 0.85, rules); 40% of money transfers at night; avg transfer ₹7,008 (1.1x own history), count 1.1x",open
+13,P0425,182,grievance,high,open complaint: commission not received,"PARTNER: P0425 | rural | Gaya, Bihar | language: Hindi | partner for 652 days
+STATUS: stable; earnings last 7d ₹468, last 28d ₹2,296 (prev 28d ₹2,336, change -2%); tier median 28d ₹1,882
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 6%; insufficient balance 1%; biometric 1%
+RISK: night money-transfer share 3%; transfer value vs own history 1.0x
+TICKETS: commission_not_received
+DIAGNOSIS: grievance (confidence 0.90, rules); open complaint: commission not received",closed
+14,P0449,182,grievance,high,open complaint: commission not received; earnings down 31% vs previous 28 days with no technical fault,"PARTNER: P0449 | semi_urban | Darbhanga, Bihar | language: Hindi | partner for 616 days
+STATUS: declining; earnings last 7d ₹254, last 28d ₹1,147 (prev 28d ₹1,658, change -31%); tier median 28d ₹1,799
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 6%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: commission_not_received
+DIAGNOSIS: grievance (confidence 0.90, rules); open complaint: commission not received; earnings down 31% vs previous 28 days with no technical fault",closed
+15,P0462,182,grievance,high,open complaint: commission not received,"PARTNER: P0462 | urban | Rewa, Madhya Pradesh | language: Hindi | partner for 499 days
+STATUS: stable; earnings last 7d ₹349, last 28d ₹1,637 (prev 28d ₹1,959, change -16%); tier median 28d ₹1,632
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 3%; insufficient balance 1%; biometric 0%
+RISK: night money-transfer share 5%; transfer value vs own history 1.0x
+TICKETS: commission_not_received
+DIAGNOSIS: grievance (confidence 0.90, rules); open complaint: commission not received",closed
+16,P0465,182,fraud_review,high,"39% of money transfers at night; avg transfer ₹6,150 (0.9x own history), count 1.0x","PARTNER: P0465 | urban | Nashik, Maharashtra | language: Marathi | partner for 473 days
+STATUS: growing; earnings last 7d ₹1,172, last 28d ₹5,560 (prev 28d ₹5,128, change +8%); tier median 28d ₹1,632
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 6%; insufficient balance 1%; biometric 0%
+RISK: night money-transfer share 39%; transfer value vs own history 0.9x
+TICKETS: none
+DIAGNOSIS: fraud_risk (confidence 0.85, rules); 39% of money transfers at night; avg transfer ₹6,150 (0.9x own history), count 1.0x",open
+17,P0468,182,grievance,high,open complaint: commission not received,"PARTNER: P0468 | urban | Rewa, Madhya Pradesh | language: Hindi | partner for 526 days
+STATUS: stable; earnings last 7d ₹449, last 28d ₹2,029 (prev 28d ₹2,079, change -2%); tier median 28d ₹1,632
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 8%; insufficient balance 2%; biometric 0%
+RISK: night money-transfer share 3%; transfer value vs own history 0.9x
+TICKETS: commission_not_received
+DIAGNOSIS: grievance (confidence 0.90, rules); open complaint: commission not received",closed
+18,P0496,182,fraud_review,high,"32% of money transfers at night; avg transfer ₹6,411 (1.2x own history), count 1.9x","PARTNER: P0496 | rural | Hazaribagh, Jharkhand | language: Hindi | partner for 964 days
+STATUS: growing; earnings last 7d ₹712, last 28d ₹3,092 (prev 28d ₹2,376, change +30%); tier median 28d ₹1,882
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 4%; insufficient balance 0%; biometric 1%
+RISK: night money-transfer share 32%; transfer value vs own history 1.2x
+TICKETS: none
+DIAGNOSIS: fraud_risk (confidence 0.85, rules); 32% of money transfers at night; avg transfer ₹6,411 (1.2x own history), count 1.9x",open
+19,P0578,182,fraud_review,high,"44% of money transfers at night; avg transfer ₹6,548 (1.4x own history), count 2.8x","PARTNER: P0578 | semi_urban | Darbhanga, Bihar | language: Hindi | partner for 271 days
+STATUS: growing; earnings last 7d ₹761, last 28d ₹2,953 (prev 28d ₹1,478, change +100%); tier median 28d ₹1,799
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 2%; insufficient balance 1%; biometric 3%
+RISK: night money-transfer share 44%; transfer value vs own history 1.4x
+TICKETS: none
+DIAGNOSIS: fraud_risk (confidence 0.85, rules); 44% of money transfers at night; avg transfer ₹6,548 (1.4x own history), count 2.8x",open
+20,P0404,182,contact_unreachable,low,PermanentChannelError('invalid or disconnected number'),"PARTNER: P0404 | semi_urban | Muzaffarpur, Bihar | language: Hindi | partner for 994 days
+STATUS: underperforming; earnings last 7d ₹110, last 28d ₹365 (prev 28d ₹340, change +7%); tier median 28d ₹1,799
+ACTIVITY: active days (28d): 27; days since last txn: 0; services used: 1
+FAILURES 14d: total 9%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 1 service(s); earns 20% of tier median",closed
+21,P0536,182,contact_unreachable,low,PermanentChannelError('invalid or disconnected number'),"PARTNER: P0536 | rural | Bikaner, Rajasthan | language: Hindi | partner for 449 days
+STATUS: underperforming; earnings last 7d ₹190, last 28d ₹685 (prev 28d ₹520, change +32%); tier median 28d ₹1,882
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 1
+FAILURES 14d: total 1%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 1 service(s); earns 36% of tier median",closed
+22,P0086,182,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0086 | semi_urban | Siliguri, West Bengal | language: Bengali | partner for 626 days
+STATUS: underperforming; earnings last 7d ₹77, last 28d ₹410 (prev 28d ₹359, change +14%); tier median 28d ₹1,799
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 26%; insufficient balance 0%; biometric 33%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: device_issue (confidence 0.93, rules); 33% of AePS withdrawals failed biometric check",closed
+23,P0461,182,contact_unreachable,low,PermanentChannelError('invalid or disconnected number'),"PARTNER: P0461 | semi_urban | Dhanbad, Jharkhand | language: Hindi | partner for 667 days
+STATUS: underperforming; earnings last 7d ₹175, last 28d ₹745 (prev 28d ₹915, change -19%); tier median 28d ₹1,799
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 1
+FAILURES 14d: total 5%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 1 service(s); earns 41% of tier median",closed
+24,P0565,196,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0565 | rural | Lucknow, Uttar Pradesh | language: Hindi | partner for 731 days
+STATUS: underperforming; earnings last 7d ₹318, last 28d ₹780 (prev 28d ₹852, change -8%); tier median 28d ₹1,880
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 20%; insufficient balance 4%; biometric 33%
+RISK: night money-transfer share 8%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: device_issue (confidence 0.93, rules); 33% of AePS withdrawals failed biometric check",closed
+25,P0468,203,grievance,high,open complaint: commission not received,"PARTNER: P0468 | urban | Rewa, Madhya Pradesh | language: Hindi | partner for 547 days
+STATUS: growing; earnings last 7d ₹625, last 28d ₹2,158 (prev 28d ₹2,018, change +7%); tier median 28d ₹1,536
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 9%; insufficient balance 3%; biometric 0%
+RISK: night money-transfer share 5%; transfer value vs own history 1.1x
+TICKETS: commission_not_received
+DIAGNOSIS: grievance (confidence 0.90, rules); open complaint: commission not received",closed
+26,P0298,203,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0298 | urban | Ranchi, Jharkhand | language: Hindi | partner for 678 days
+STATUS: declining; earnings last 7d ₹39, last 28d ₹368 (prev 28d ₹602, change -39%); tier median 28d ₹1,536
+ACTIVITY: active days (28d): 26; days since last txn: 0; services used: 5
+FAILURES 14d: total 9%; insufficient balance 2%; biometric 50%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 1.00, rules); 50% of AePS withdrawals failed biometric check; device complaint open",closed
+27,P0276,210,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0276 | semi_urban | Rewa, Madhya Pradesh | language: Hindi | partner for 566 days
+STATUS: underperforming; earnings last 7d ₹152, last 28d ₹162 (prev 28d ₹0, change +0%); tier median 28d ₹1,728
+ACTIVITY: active days (28d): 8; days since last txn: 0; services used: 5
+FAILURES 14d: total 8%; insufficient balance 0%; biometric 25%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: device_issue (confidence 0.85, rules); 25% of AePS withdrawals failed biometric check",closed
+28,P0314,210,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0314 | semi_urban | Hazaribagh, Jharkhand | language: Hindi | partner for 651 days
+STATUS: underperforming; earnings last 7d ₹154, last 28d ₹624 (prev 28d ₹700, change -11%); tier median 28d ₹1,728
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 23%; insufficient balance 0%; biometric 43%
+RISK: night money-transfer share 0%; transfer value vs own history 0.9x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 1.00, rules); 43% of AePS withdrawals failed biometric check; device complaint open",closed
+29,P0020,217,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0020 | urban | Panna, Madhya Pradesh | language: Hindi | partner for 333 days
+STATUS: underperforming; earnings last 7d ₹73, last 28d ₹466 (prev 28d ₹569, change -18%); tier median 28d ₹1,521
+ACTIVITY: active days (28d): 27; days since last txn: 0; services used: 5
+FAILURES 14d: total 12%; insufficient balance 0%; biometric 17%
+RISK: night money-transfer share 0%; transfer value vs own history 0.9x
+TICKETS: none
+DIAGNOSIS: device_issue (confidence 0.77, rules); 17% of AePS withdrawals failed biometric check",closed
+30,P0468,224,grievance,high,open complaint: commission not received,"PARTNER: P0468 | urban | Rewa, Madhya Pradesh | language: Hindi | partner for 568 days
+STATUS: growing; earnings last 7d ₹809, last 28d ₹3,078 (prev 28d ₹2,024, change +52%); tier median 28d ₹1,624
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 8%; insufficient balance 2%; biometric 6%
+RISK: night money-transfer share 4%; transfer value vs own history 1.0x
+TICKETS: commission_not_received
+DIAGNOSIS: grievance (confidence 0.90, rules); open complaint: commission not received",closed
+31,P0290,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0290 | urban | Hazaribagh, Jharkhand | language: Hindi | partner for 60 days
+STATUS: never_activated; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,624
+ACTIVITY: active days (28d): 0; days since last txn: never; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: not_activated (confidence 0.95, memory); partner/field officer reported: not_activated (day None); onboarded 60 days ago, zero transactions
+HISTORY: day 210: onboarding_kit for not_activated -> no success; day 196: reactivation_call for not_activated -> no success; day 182: field_visit for not_activated -> no success
+FACTS: revealed_cause=not_activated",closed
+32,P0599,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0599 | semi_urban | Bikaner, Rajasthan | language: Hindi | partner for 672 days
+STATUS: declining; earnings last 7d ₹108, last 28d ₹412 (prev 28d ₹522, change -21%); tier median 28d ₹1,742
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 32%; insufficient balance 38%; biometric 8%
+RISK: night money-transfer share 6%; transfer value vs own history 1.1x
+TICKETS: none
+DIAGNOSIS: low_liquidity (confidence 0.95, memory); partner/field officer reported: low_liquidity (day None); 38% of wallet-based transactions failed: insufficient balance
+HISTORY: day 210: liquidity_guidance for low_liquidity -> no success; day 196: field_visit for low_liquidity -> no success; day 182: credit_line_referral for low_liquidity -> no success
+FACTS: revealed_cause=low_liquidity",closed
+33,P0236,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0236 | rural | Bardhaman, West Bengal | language: Bengali | partner for 70 days
+STATUS: never_activated; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,865
+ACTIVITY: active days (28d): 0; days since last txn: never; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: not_activated (confidence 0.95, memory); partner/field officer reported: not_activated (day None); onboarded 70 days ago, zero transactions
+HISTORY: day 210: field_visit for not_activated -> no success; day 196: onboarding_kit for not_activated -> no success; day 182: reactivation_call for not_activated -> no success
+FACTS: revealed_cause=not_activated",closed
+34,P0595,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0595 | rural | Bardhaman, West Bengal | language: Bengali | partner for 1076 days
+STATUS: underperforming; earnings last 7d ₹234, last 28d ₹1,038 (prev 28d ₹1,285, change -19%); tier median 28d ₹1,865
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 17%; insufficient balance 0%; biometric 28%
+RISK: night money-transfer share 0%; transfer value vs own history 0.9x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.93, rules); 28% of AePS withdrawals failed biometric check; device complaint open
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+35,P0454,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0454 | semi_urban | Bardhaman, West Bengal | language: Bengali | partner for 607 days
+STATUS: stable; earnings last 7d ₹652, last 28d ₹2,214 (prev 28d ₹2,531, change -13%); tier median 28d ₹1,742
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 24%; insufficient balance 31%; biometric 0%
+RISK: night money-transfer share 2%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: low_liquidity (confidence 0.91, rules); 31% of wallet-based transactions failed: insufficient balance
+HISTORY: day 210: credit_line_referral for low_liquidity -> no success; day 196: credit_line_referral for low_liquidity -> no success; day 182: liquidity_guidance for low_liquidity -> no success",closed
+36,P0345,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0345 | rural | Gorakhpur, Uttar Pradesh | language: Hindi | partner for 516 days
+STATUS: stable; earnings last 7d ₹221, last 28d ₹1,167 (prev 28d ₹1,218, change -4%); tier median 28d ₹1,865
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 23%; insufficient balance 0%; biometric 32%
+RISK: night money-transfer share 0%; transfer value vs own history 1.1x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.97, rules); 32% of AePS withdrawals failed biometric check; device complaint open
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+37,P0019,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0019 | semi_urban | Nagpur, Maharashtra | language: Marathi | partner for 1101 days
+STATUS: stable; earnings last 7d ₹190, last 28d ₹1,048 (prev 28d ₹1,104, change -5%); tier median 28d ₹1,742
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 24%; insufficient balance 0%; biometric 43%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 1.00, rules); 43% of AePS withdrawals failed biometric check; device complaint open
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+38,P0089,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0089 | semi_urban | Nagpur, Maharashtra | language: Marathi | partner for 1012 days
+STATUS: stable; earnings last 7d ₹322, last 28d ₹1,110 (prev 28d ₹1,297, change -14%); tier median 28d ₹1,742
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 15%; insufficient balance 1%; biometric 45%
+RISK: night money-transfer share 4%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 1.00, rules); 45% of AePS withdrawals failed biometric check; device complaint open
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+39,P0411,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0411 | semi_urban | Muzaffarpur, Bihar | language: Hindi | partner for 749 days
+STATUS: underperforming; earnings last 7d ₹250, last 28d ₹870 (prev 28d ₹790, change +10%); tier median 28d ₹1,742
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 1
+FAILURES 14d: total 4%; insufficient balance 0%; biometric 2%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 50% of tier median
+HISTORY: day 210: field_visit for narrow_service_mix -> no success; day 196: cross_sell_training for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",closed
+40,P0416,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0416 | semi_urban | Bardhaman, West Bengal | language: Bengali | partner for 600 days
+STATUS: stable; earnings last 7d ₹254, last 28d ₹1,220 (prev 28d ₹1,374, change -11%); tier median 28d ₹1,742
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 13%; insufficient balance 3%; biometric 23%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.88, rules); 23% of AePS withdrawals failed biometric check; device complaint open
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+41,P0189,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0189 | rural | Nashik, Maharashtra | language: Marathi | partner for 844 days
+STATUS: stable; earnings last 7d ₹488, last 28d ₹1,864 (prev 28d ₹2,055, change -9%); tier median 28d ₹1,865
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 19%; insufficient balance 1%; biometric 29%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.94, rules); 29% of AePS withdrawals failed biometric check; device complaint open
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+42,P0460,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0460 | semi_urban | Patna, Bihar | language: Hindi | partner for 958 days
+STATUS: stable; earnings last 7d ₹896, last 28d ₹4,012 (prev 28d ₹4,610, change -13%); tier median 28d ₹1,742
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 14%; insufficient balance 1%; biometric 25%
+RISK: night money-transfer share 2%; transfer value vs own history 0.9x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.90, rules); 25% of AePS withdrawals failed biometric check; device complaint open
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+43,P0207,224,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0207 | urban | Bikaner, Rajasthan | language: Hindi | partner for 389 days
+STATUS: stable; earnings last 7d ₹678, last 28d ₹2,498 (prev 28d ₹2,614, change -4%); tier median 28d ₹1,624
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 6%; insufficient balance 2%; biometric 16%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: device_issue (confidence 0.76, rules); 16% of AePS withdrawals failed biometric check
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+44,P0064,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0064 | rural | Ranchi, Jharkhand | language: Hindi | partner for 489 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,830
+ACTIVITY: active days (28d): 0; days since last txn: 104; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.95, memory); partner/field officer reported: inactive (day None); no transactions for 104 days
+HISTORY: day 217: reactivation_call for inactive -> no success; day 203: field_visit for inactive -> no success; day 182: commission_booster for inactive -> no success
+FACTS: revealed_cause=inactive",closed
+45,P0115,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0115 | rural | Rewa, Madhya Pradesh | language: Hindi | partner for 992 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,830
+ACTIVITY: active days (28d): 0; days since last txn: 86; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.95, memory); partner/field officer reported: inactive (day None); no transactions for 86 days
+HISTORY: day 217: field_visit for inactive -> no success; day 196: commission_booster for inactive -> no success; day 182: reactivation_call for inactive -> no success
+FACTS: revealed_cause=inactive",closed
+46,P0118,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0118 | rural | Rewa, Madhya Pradesh | language: Hindi | partner for 790 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,830
+ACTIVITY: active days (28d): 0; days since last txn: 158; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.95, memory); partner/field officer reported: inactive (day None); no transactions for 158 days
+HISTORY: day 217: reactivation_call for inactive -> no success; day 203: field_visit for inactive -> no success; day 182: commission_booster for inactive -> no success
+FACTS: revealed_cause=inactive",closed
+47,P0121,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0121 | rural | Bikaner, Rajasthan | language: Hindi | partner for 990 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,830
+ACTIVITY: active days (28d): 0; days since last txn: 164; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.95, memory); partner/field officer reported: inactive (day None); no transactions for 164 days
+HISTORY: day 210: commission_booster for inactive -> no success; day 196: field_visit for inactive -> no success; day 182: reactivation_call for inactive -> no success
+FACTS: revealed_cause=inactive",closed
+48,P0353,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0353 | rural | Muzaffarpur, Bihar | language: Hindi | partner for 380 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,830
+ACTIVITY: active days (28d): 0; days since last txn: 112; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 112 days
+HISTORY: day 210: commission_booster for inactive -> no success; day 196: reactivation_call for inactive -> no success; day 182: field_visit for inactive -> no success
+FACTS: revealed_cause=inactive",closed
+49,P0414,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0414 | semi_urban | Siliguri, West Bengal | language: Bengali | partner for 591 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,801
+ACTIVITY: active days (28d): 0; days since last txn: 77; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 77 days
+HISTORY: day 217: reactivation_call for inactive -> no success; day 196: commission_booster for inactive -> no success; day 182: field_visit for inactive -> no success
+FACTS: revealed_cause=inactive",closed
+50,P0469,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0469 | semi_urban | Ranchi, Jharkhand | language: Hindi | partner for 759 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,801
+ACTIVITY: active days (28d): 0; days since last txn: 150; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 150 days
+HISTORY: day 217: reactivation_call for inactive -> no success; day 196: commission_booster for inactive -> no success; day 182: field_visit for inactive -> no success
+FACTS: bad_channel=whatsapp, revealed_cause=inactive",closed
+51,P0096,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0096 | urban | Nagpur, Maharashtra | language: Marathi | partner for 494 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,646
+ACTIVITY: active days (28d): 0; days since last txn: 163; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 163 days
+HISTORY: day 217: reactivation_call for inactive -> no success; day 196: commission_booster for inactive -> no success; day 182: field_visit for inactive -> no success
+FACTS: revealed_cause=inactive",closed
+52,P0234,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0234 | urban | Nagpur, Maharashtra | language: Marathi | partner for 634 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,646
+ACTIVITY: active days (28d): 0; days since last txn: 80; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.95, memory); partner/field officer reported: inactive (day None); no transactions for 80 days
+HISTORY: day 217: field_visit for inactive -> no success; day 196: commission_booster for inactive -> no success; day 182: reactivation_call for inactive -> no success
+FACTS: revealed_cause=inactive",closed
+53,P0387,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0387 | urban | Hazaribagh, Jharkhand | language: Hindi | partner for 767 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,646
+ACTIVITY: active days (28d): 0; days since last txn: 184; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.95, memory); partner/field officer reported: inactive (day None); no transactions for 184 days
+HISTORY: day 217: field_visit for inactive -> no success; day 196: commission_booster for inactive -> no success; day 182: reactivation_call for inactive -> no success
+FACTS: revealed_cause=inactive",closed
+54,P0279,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0279 | urban | Nagpur, Maharashtra | language: Marathi | partner for 1043 days
+STATUS: underperforming; earnings last 7d ₹28, last 28d ₹123 (prev 28d ₹111, change +11%); tier median 28d ₹1,646
+ACTIVITY: active days (28d): 27; days since last txn: 0; services used: 1
+FAILURES 14d: total 5%; insufficient balance 3%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 7% of tier median
+HISTORY: day 217: field_visit for narrow_service_mix -> no success; day 196: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: bad_channel=whatsapp, revealed_cause=narrow_service_mix",closed
+55,P0229,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0229 | urban | Gaya, Bihar | language: Hindi | partner for 374 days
+STATUS: underperforming; earnings last 7d ₹33, last 28d ₹156 (prev 28d ₹134, change +16%); tier median 28d ₹1,646
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 3%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 2 service(s); earns 9% of tier median
+HISTORY: day 210: commission_booster for narrow_service_mix -> no success; day 196: field_visit for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",closed
+56,P0574,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0574 | urban | Hazaribagh, Jharkhand | language: Hindi | partner for 534 days
+STATUS: underperforming; earnings last 7d ₹30, last 28d ₹162 (prev 28d ₹135, change +20%); tier median 28d ₹1,646
+ACTIVITY: active days (28d): 27; days since last txn: 0; services used: 1
+FAILURES 14d: total 4%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 10% of tier median
+HISTORY: day 210: commission_booster for narrow_service_mix -> no success; day 196: field_visit for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: bad_channel=whatsapp, revealed_cause=narrow_service_mix",closed
+57,P0422,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0422 | urban | Bardhaman, West Bengal | language: Bengali | partner for 1086 days
+STATUS: underperforming; earnings last 7d ₹58, last 28d ₹232 (prev 28d ₹195, change +19%); tier median 28d ₹1,646
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 1
+FAILURES 14d: total 8%; insufficient balance 1%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 14% of tier median
+HISTORY: day 210: commission_booster for narrow_service_mix -> no success; day 196: field_visit for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",closed
+58,P0357,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0357 | urban | Gorakhpur, Uttar Pradesh | language: Hindi | partner for 657 days
+STATUS: underperforming; earnings last 7d ₹74, last 28d ₹300 (prev 28d ₹264, change +14%); tier median 28d ₹1,646
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 1
+FAILURES 14d: total 4%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 18% of tier median
+HISTORY: day 217: field_visit for narrow_service_mix -> no success; day 196: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",closed
+59,P0485,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0485 | semi_urban | Hazaribagh, Jharkhand | language: Hindi | partner for 473 days
+STATUS: underperforming; earnings last 7d ₹95, last 28d ₹465 (prev 28d ₹430, change +8%); tier median 28d ₹1,801
+ACTIVITY: active days (28d): 25; days since last txn: 1; services used: 1
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 26% of tier median
+HISTORY: day 217: cross_sell_training for narrow_service_mix -> no success; day 203: field_visit for narrow_service_mix -> no success; day 182: commission_booster for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",closed
+60,P0285,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0285 | urban | Malda, West Bengal | language: Bengali | partner for 1090 days
+STATUS: underperforming; earnings last 7d ₹86, last 28d ₹399 (prev 28d ₹417, change -4%); tier median 28d ₹1,646
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 5%; insufficient balance 1%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 24% of tier median
+HISTORY: day 217: cross_sell_training for narrow_service_mix -> no success; day 203: cross_sell_training for narrow_service_mix -> no success; day 182: commission_booster for narrow_service_mix -> no success",closed
+61,P0131,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0131 | urban | Hazaribagh, Jharkhand | language: Hindi | partner for 615 days
+STATUS: underperforming; earnings last 7d ₹90, last 28d ₹402 (prev 28d ₹365, change +10%); tier median 28d ₹1,646
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 6%; insufficient balance 1%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 24% of tier median
+HISTORY: day 217: cross_sell_training for narrow_service_mix -> no success; day 196: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: bad_channel=whatsapp",closed
+62,P0193,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0193 | rural | Nashik, Maharashtra | language: Marathi | partner for 1064 days
+STATUS: underperforming; earnings last 7d ₹208, last 28d ₹910 (prev 28d ₹927, change -2%); tier median 28d ₹1,830
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 8%; insufficient balance 0%; biometric 6%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 50% of tier median
+HISTORY: day 217: cross_sell_training for narrow_service_mix -> no success; day 203: cross_sell_training for narrow_service_mix -> no success; day 182: commission_booster for narrow_service_mix -> no success",closed
+63,P0065,231,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0065 | semi_urban | Latur, Maharashtra | language: Marathi | partner for 1019 days
+STATUS: underperforming; earnings last 7d ₹280, last 28d ₹967 (prev 28d ₹862, change +12%); tier median 28d ₹1,801
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 5%; insufficient balance 0%; biometric 1%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 54% of tier median
+HISTORY: day 217: cross_sell_training for narrow_service_mix -> no success; day 203: cross_sell_training for narrow_service_mix -> no success; day 189: cross_sell_training for narrow_service_mix -> no success
+FACTS: bad_channel=whatsapp",closed
+64,P0583,238,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0583 | rural | Bardhaman, West Bengal | language: Bengali | partner for 613 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,894
+ACTIVITY: active days (28d): 0; days since last txn: 97; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 97 days
+HISTORY: day 217: commission_booster for inactive -> no success; day 196: reactivation_call for inactive -> no success; day 182: field_visit for inactive -> no success
+FACTS: revealed_cause=inactive",closed
+65,P0435,238,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0435 | urban | Dhanbad, Jharkhand | language: Hindi | partner for 366 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,648
+ACTIVITY: active days (28d): 0; days since last txn: 142; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 142 days
+HISTORY: day 217: commission_booster for inactive -> no success; day 196: reactivation_call for inactive -> no success; day 182: field_visit for inactive -> no success
+FACTS: revealed_cause=inactive",closed
+66,P0314,238,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0314 | semi_urban | Hazaribagh, Jharkhand | language: Hindi | partner for 679 days
+STATUS: declining; earnings last 7d ₹110, last 28d ₹482 (prev 28d ₹624, change -23%); tier median 28d ₹1,812
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 24%; insufficient balance 3%; biometric 35%
+RISK: night money-transfer share 9%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.95, memory); partner/field officer reported: device_issue (day None); 35% of AePS withdrawals failed biometric check; device complaint open",closed
+67,P0314,238,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0314 | semi_urban | Hazaribagh, Jharkhand | language: Hindi | partner for 679 days
+STATUS: declining; earnings last 7d ₹110, last 28d ₹482 (prev 28d ₹624, change -23%); tier median 28d ₹1,812
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 24%; insufficient balance 3%; biometric 35%
+RISK: night money-transfer share 9%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.95, memory); partner/field officer reported: device_issue (day None); 35% of AePS withdrawals failed biometric check; device complaint open
+HISTORY: day 224: field_visit for device_issue -> no success; day 210: device_replacement for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success
+FACTS: revealed_cause=device_issue",closed
+68,P0300,238,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0300 | semi_urban | Bhopal, Madhya Pradesh | language: Hindi | partner for 932 days
+STATUS: declining; earnings last 7d ₹146, last 28d ₹578 (prev 28d ₹738, change -22%); tier median 28d ₹1,812
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 2%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); earnings down 22% vs previous 28 days with no technical fault; offers only 2 service(s); earns 32% of tier median
+HISTORY: day 224: field_visit for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",closed
+69,P0586,238,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0586 | urban | Malda, West Bengal | language: Bengali | partner for 1076 days
+STATUS: underperforming; earnings last 7d ₹126, last 28d ₹477 (prev 28d ₹538, change -11%); tier median 28d ₹1,648
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 1
+FAILURES 14d: total 5%; insufficient balance 1%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 1 service(s); earns 29% of tier median
+HISTORY: day 224: cross_sell_training for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success; day 182: commission_booster for narrow_service_mix -> no success",closed
+70,P0023,238,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0023 | semi_urban | Patna, Bihar | language: Hindi | partner for 862 days
+STATUS: underperforming; earnings last 7d ₹190, last 28d ₹685 (prev 28d ₹700, change -2%); tier median 28d ₹1,812
+ACTIVITY: active days (28d): 27; days since last txn: 0; services used: 1
+FAILURES 14d: total 3%; insufficient balance 0%; biometric 1%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 38% of tier median
+HISTORY: day 224: field_visit for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",closed
+71,P0127,238,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0127 | rural | Bareilly, Uttar Pradesh | language: Hindi | partner for 504 days
+STATUS: underperforming; earnings last 7d ₹214, last 28d ₹936 (prev 28d ₹1,060, change -12%); tier median 28d ₹1,894
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 8%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 2 service(s); earns 49% of tier median
+HISTORY: day 224: field_visit for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success; day 189: cross_sell_training for narrow_service_mix -> no success
+FACTS: bad_channel=whatsapp, revealed_cause=narrow_service_mix",closed
+72,P0108,238,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0108 | semi_urban | Gorakhpur, Uttar Pradesh | language: Hindi | partner for 355 days
+STATUS: underperforming; earnings last 7d ₹250, last 28d ₹970 (prev 28d ₹865, change +12%); tier median 28d ₹1,812
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 1
+FAILURES 14d: total 6%; insufficient balance 0%; biometric 4%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 54% of tier median
+HISTORY: day 224: field_visit for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",closed
+73,P0577,238,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0577 | semi_urban | Ranchi, Jharkhand | language: Hindi | partner for 494 days
+STATUS: declining; earnings last 7d ₹300, last 28d ₹1,083 (prev 28d ₹1,366, change -21%); tier median 28d ₹1,812
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 8%; insufficient balance 0%; biometric 5%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 60% of tier median; earnings down 21% vs previous 28 days with no technical fault
+HISTORY: day 224: cross_sell_training for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success",closed
+74,P0413,238,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0413 | urban | Gaya, Bihar | language: Hindi | partner for 763 days
+STATUS: underperforming; earnings last 7d ₹241, last 28d ₹847 (prev 28d ₹1,029, change -18%); tier median 28d ₹1,648
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 5%; insufficient balance 0%; biometric 17%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.82, rules); 17% of AePS withdrawals failed biometric check; device complaint open",closed
+75,P0041,238,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0041 | rural | Malda, West Bengal | language: Bengali | partner for 519 days
+STATUS: stable; earnings last 7d ₹396, last 28d ₹1,578 (prev 28d ₹1,848, change -15%); tier median 28d ₹1,894
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 17%; insufficient balance 1%; biometric 18%
+RISK: night money-transfer share 0%; transfer value vs own history 1.1x
+TICKETS: none
+DIAGNOSIS: device_issue (confidence 0.78, rules); 18% of AePS withdrawals failed biometric check",closed
+76,P0468,245,grievance,high,open complaint: commission not received,"PARTNER: P0468 | urban | Rewa, Madhya Pradesh | language: Hindi | partner for 589 days
+STATUS: growing; earnings last 7d ₹908, last 28d ₹3,684 (prev 28d ₹2,860, change +29%); tier median 28d ₹1,608
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 5%; insufficient balance 1%; biometric 3%
+RISK: night money-transfer share 3%; transfer value vs own history 1.0x
+TICKETS: commission_not_received
+DIAGNOSIS: grievance (confidence 0.90, rules); open complaint: commission not received",closed
+77,P0236,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0236 | rural | Bardhaman, West Bengal | language: Bengali | partner for 91 days
+STATUS: never_activated; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,912
+ACTIVITY: active days (28d): 0; days since last txn: never; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: not_activated (confidence 0.95, memory); partner/field officer reported: not_activated (day None); onboarded 91 days ago, zero transactions
+HISTORY: day 210: field_visit for not_activated -> no success; day 196: onboarding_kit for not_activated -> no success; day 182: reactivation_call for not_activated -> no success
+FACTS: revealed_cause=not_activated",closed
+78,P0599,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0599 | semi_urban | Bikaner, Rajasthan | language: Hindi | partner for 693 days
+STATUS: underperforming; earnings last 7d ₹142, last 28d ₹560 (prev 28d ₹412, change +36%); tier median 28d ₹1,836
+ACTIVITY: active days (28d): 27; days since last txn: 0; services used: 5
+FAILURES 14d: total 20%; insufficient balance 30%; biometric 0%
+RISK: night money-transfer share 11%; transfer value vs own history 1.1x
+TICKETS: none
+DIAGNOSIS: low_liquidity (confidence 0.90, rules); 30% of wallet-based transactions failed: insufficient balance
+HISTORY: day 210: liquidity_guidance for low_liquidity -> no success; day 196: field_visit for low_liquidity -> no success; day 182: credit_line_referral for low_liquidity -> no success
+FACTS: revealed_cause=low_liquidity",closed
+79,P0087,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0087 | semi_urban | Bikaner, Rajasthan | language: Hindi | partner for 930 days
+STATUS: underperforming; earnings last 7d ₹90, last 28d ₹551 (prev 28d ₹600, change -8%); tier median 28d ₹1,836
+ACTIVITY: active days (28d): 27; days since last txn: 1; services used: 5
+FAILURES 14d: total 5%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 1.2x
+TICKETS: none
+DIAGNOSIS: demand_decline (confidence 0.95, memory); partner/field officer reported: demand_decline (day None)
+HISTORY: day 231: field_visit for demand_decline -> no success; day 210: commission_booster for demand_decline -> no success; day 189: commission_booster for demand_decline -> no success
+FACTS: revealed_cause=demand_decline",closed
+80,P0595,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0595 | rural | Bardhaman, West Bengal | language: Bengali | partner for 1097 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹526 (prev 28d ₹1,076, change -51%); tier median 28d ₹1,912
+ACTIVITY: active days (28d): 14; days since last txn: 14; services used: 4
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: device_not_working
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 14 days
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+81,P0076,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0076 | urban | Siliguri, West Bengal | language: Bengali | partner for 550 days
+STATUS: underperforming; earnings last 7d ₹47, last 28d ₹216 (prev 28d ₹239, change -10%); tier median 28d ₹1,608
+ACTIVITY: active days (28d): 26; days since last txn: 0; services used: 2
+FAILURES 14d: total 3%; insufficient balance 2%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 13% of tier median
+HISTORY: day 231: field_visit for narrow_service_mix -> no success; day 217: cross_sell_training for narrow_service_mix -> no success; day 203: field_visit for narrow_service_mix -> no success
+FACTS: revealed_cause=healthy",closed
+82,P0448,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0448 | semi_urban | Latur, Maharashtra | language: Marathi | partner for 994 days
+STATUS: underperforming; earnings last 7d ₹96, last 28d ₹556 (prev 28d ₹456, change +22%); tier median 28d ₹1,836
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 1%; insufficient balance 0%; biometric 2%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 30% of tier median
+HISTORY: day 224: commission_booster for narrow_service_mix -> no success; day 210: field_visit for narrow_service_mix -> no success; day 196: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=healthy",closed
+83,P0424,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0424 | semi_urban | Varanasi, Uttar Pradesh | language: Hindi | partner for 527 days
+STATUS: underperforming; earnings last 7d ₹210, last 28d ₹664 (prev 28d ₹648, change +3%); tier median 28d ₹1,836
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 4%; insufficient balance 3%; biometric 2%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 36% of tier median
+HISTORY: day 231: field_visit for narrow_service_mix -> no success; day 217: cross_sell_training for narrow_service_mix -> no success; day 196: commission_booster for narrow_service_mix -> no success
+FACTS: revealed_cause=healthy",closed
+84,P0345,245,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0345 | rural | Gorakhpur, Uttar Pradesh | language: Hindi | partner for 537 days
+STATUS: declining; earnings last 7d ₹262, last 28d ₹852 (prev 28d ₹1,216, change -30%); tier median 28d ₹1,912
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 23%; insufficient balance 2%; biometric 29%
+RISK: night money-transfer share 6%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.94, rules); 29% of AePS withdrawals failed biometric check; device complaint open",closed
+85,P0345,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0345 | rural | Gorakhpur, Uttar Pradesh | language: Hindi | partner for 537 days
+STATUS: declining; earnings last 7d ₹262, last 28d ₹852 (prev 28d ₹1,216, change -30%); tier median 28d ₹1,912
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 23%; insufficient balance 2%; biometric 29%
+RISK: night money-transfer share 6%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.94, rules); 29% of AePS withdrawals failed biometric check; device complaint open
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+86,P0454,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0454 | semi_urban | Bardhaman, West Bengal | language: Bengali | partner for 628 days
+STATUS: stable; earnings last 7d ₹483, last 28d ₹2,076 (prev 28d ₹2,232, change -7%); tier median 28d ₹1,836
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 27%; insufficient balance 30%; biometric 1%
+RISK: night money-transfer share 5%; transfer value vs own history 1.1x
+TICKETS: none
+DIAGNOSIS: low_liquidity (confidence 0.90, rules); 30% of wallet-based transactions failed: insufficient balance
+HISTORY: day 210: credit_line_referral for low_liquidity -> no success; day 196: credit_line_referral for low_liquidity -> no success; day 182: liquidity_guidance for low_liquidity -> no success",closed
+87,P0306,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0306 | semi_urban | Rewa, Madhya Pradesh | language: Hindi | partner for 827 days
+STATUS: underperforming; earnings last 7d ₹212, last 28d ₹934 (prev 28d ₹766, change +22%); tier median 28d ₹1,836
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 7%; insufficient balance 0%; biometric 3%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 51% of tier median
+HISTORY: day 231: field_visit for narrow_service_mix -> no success; day 210: commission_booster for narrow_service_mix -> no success; day 196: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=healthy",closed
+88,P0497,245,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0497 | urban | Bikaner, Rajasthan | language: Hindi | partner for 881 days
+STATUS: underperforming; earnings last 7d ₹199, last 28d ₹729 (prev 28d ₹788, change -7%); tier median 28d ₹1,608
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 7%; insufficient balance 1%; biometric 31%
+RISK: night money-transfer share 0%; transfer value vs own history 1.1x
+TICKETS: none
+DIAGNOSIS: device_issue (confidence 0.91, rules); 31% of AePS withdrawals failed biometric check",closed
+89,P0411,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0411 | semi_urban | Muzaffarpur, Bihar | language: Hindi | partner for 770 days
+STATUS: underperforming; earnings last 7d ₹266, last 28d ₹1,016 (prev 28d ₹840, change +21%); tier median 28d ₹1,836
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 4%; insufficient balance 0%; biometric 1%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 2 service(s); earns 55% of tier median
+HISTORY: day 210: field_visit for narrow_service_mix -> no success; day 196: cross_sell_training for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",closed
+90,P0460,245,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0460 | semi_urban | Patna, Bihar | language: Hindi | partner for 979 days
+STATUS: stable; earnings last 7d ₹989, last 28d ₹3,667 (prev 28d ₹4,252, change -14%); tier median 28d ₹1,836
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 15%; insufficient balance 1%; biometric 30%
+RISK: night money-transfer share 8%; transfer value vs own history 0.9x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.95, rules); 30% of AePS withdrawals failed biometric check; device complaint open",closed
+91,P0460,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0460 | semi_urban | Patna, Bihar | language: Hindi | partner for 979 days
+STATUS: stable; earnings last 7d ₹989, last 28d ₹3,667 (prev 28d ₹4,252, change -14%); tier median 28d ₹1,836
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 15%; insufficient balance 1%; biometric 30%
+RISK: night money-transfer share 8%; transfer value vs own history 0.9x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.95, rules); 30% of AePS withdrawals failed biometric check; device complaint open
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+92,P0207,245,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0207 | urban | Bikaner, Rajasthan | language: Hindi | partner for 410 days
+STATUS: stable; earnings last 7d ₹539, last 28d ₹2,323 (prev 28d ₹2,355, change -1%); tier median 28d ₹1,608
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 7%; insufficient balance 2%; biometric 29%
+RISK: night money-transfer share 5%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: device_issue (confidence 0.89, rules); 29% of AePS withdrawals failed biometric check",closed
+93,P0207,245,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0207 | urban | Bikaner, Rajasthan | language: Hindi | partner for 410 days
+STATUS: stable; earnings last 7d ₹539, last 28d ₹2,323 (prev 28d ₹2,355, change -1%); tier median 28d ₹1,608
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 7%; insufficient balance 2%; biometric 29%
+RISK: night money-transfer share 5%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: device_issue (confidence 0.89, rules); 29% of AePS withdrawals failed biometric check
+HISTORY: day 210: device_troubleshoot for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success",closed
+94,P0512,245,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0512 | urban | Nashik, Maharashtra | language: Marathi | partner for 762 days
+STATUS: growing; earnings last 7d ₹617, last 28d ₹2,183 (prev 28d ₹2,062, change +6%); tier median 28d ₹1,608
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 5%; insufficient balance 1%; biometric 15%
+RISK: night money-transfer share 6%; transfer value vs own history 0.9x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.80, rules); 15% of AePS withdrawals failed biometric check; device complaint open",closed
+95,P0064,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0064 | rural | Ranchi, Jharkhand | language: Hindi | partner for 510 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,942
+ACTIVITY: active days (28d): 0; days since last txn: 125; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 125 days
+HISTORY: day 217: reactivation_call for inactive -> no success; day 203: field_visit for inactive -> no success; day 182: commission_booster for inactive -> no success
+FACTS: revealed_cause=inactive",open
+96,P0414,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0414 | semi_urban | Siliguri, West Bengal | language: Bengali | partner for 612 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,777
+ACTIVITY: active days (28d): 0; days since last txn: 98; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 98 days
+HISTORY: day 217: reactivation_call for inactive -> no success; day 196: commission_booster for inactive -> no success; day 182: field_visit for inactive -> no success
+FACTS: revealed_cause=inactive",open
+97,P0234,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0234 | urban | Nagpur, Maharashtra | language: Marathi | partner for 655 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,621
+ACTIVITY: active days (28d): 0; days since last txn: 101; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.95, memory); partner/field officer reported: inactive (day None); no transactions for 101 days
+HISTORY: day 217: field_visit for inactive -> no success; day 196: commission_booster for inactive -> no success; day 182: reactivation_call for inactive -> no success
+FACTS: revealed_cause=inactive",open
+98,P0387,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0387 | urban | Hazaribagh, Jharkhand | language: Hindi | partner for 788 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,621
+ACTIVITY: active days (28d): 0; days since last txn: 205; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.95, memory); partner/field officer reported: inactive (day None); no transactions for 205 days
+HISTORY: day 217: field_visit for inactive -> no success; day 196: commission_booster for inactive -> no success; day 182: reactivation_call for inactive -> no success
+FACTS: revealed_cause=inactive",open
+99,P0279,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0279 | urban | Nagpur, Maharashtra | language: Marathi | partner for 1064 days
+STATUS: underperforming; earnings last 7d ₹32, last 28d ₹114 (prev 28d ₹126, change -10%); tier median 28d ₹1,621
+ACTIVITY: active days (28d): 27; days since last txn: 0; services used: 1
+FAILURES 14d: total 9%; insufficient balance 4%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 7% of tier median
+HISTORY: day 217: field_visit for narrow_service_mix -> no success; day 196: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: bad_channel=whatsapp, revealed_cause=narrow_service_mix",open
+100,P0574,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0574 | urban | Hazaribagh, Jharkhand | language: Hindi | partner for 555 days
+STATUS: underperforming; earnings last 7d ₹88, last 28d ₹244 (prev 28d ₹174, change +40%); tier median 28d ₹1,621
+ACTIVITY: active days (28d): 27; days since last txn: 0; services used: 2
+FAILURES 14d: total 2%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 15% of tier median
+HISTORY: day 210: commission_booster for narrow_service_mix -> no success; day 196: field_visit for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: bad_channel=whatsapp, revealed_cause=narrow_service_mix",open
+101,P0357,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0357 | urban | Gorakhpur, Uttar Pradesh | language: Hindi | partner for 678 days
+STATUS: underperforming; earnings last 7d ₹76, last 28d ₹298 (prev 28d ₹306, change -2%); tier median 28d ₹1,621
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 1
+FAILURES 14d: total 5%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 18% of tier median
+HISTORY: day 217: field_visit for narrow_service_mix -> no success; day 196: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",open
+102,P0229,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0229 | urban | Gaya, Bihar | language: Hindi | partner for 395 days
+STATUS: underperforming; earnings last 7d ₹42, last 28d ₹148 (prev 28d ₹154, change -3%); tier median 28d ₹1,621
+ACTIVITY: active days (28d): 25; days since last txn: 0; services used: 2
+FAILURES 14d: total 6%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 9% of tier median
+HISTORY: day 210: commission_booster for narrow_service_mix -> no success; day 196: field_visit for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",open
+103,P0485,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0485 | semi_urban | Hazaribagh, Jharkhand | language: Hindi | partner for 494 days
+STATUS: underperforming; earnings last 7d ₹135, last 28d ₹435 (prev 28d ₹455, change -4%); tier median 28d ₹1,777
+ACTIVITY: active days (28d): 25; days since last txn: 0; services used: 1
+FAILURES 14d: total 6%; insufficient balance 0%; biometric 2%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 1 service(s); earns 24% of tier median
+HISTORY: day 217: cross_sell_training for narrow_service_mix -> no success; day 203: field_visit for narrow_service_mix -> no success; day 182: commission_booster for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",open
+104,P0422,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0422 | urban | Bardhaman, West Bengal | language: Bengali | partner for 1107 days
+STATUS: underperforming; earnings last 7d ₹111, last 28d ₹327 (prev 28d ₹216, change +51%); tier median 28d ₹1,621
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 6%; insufficient balance 2%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 20% of tier median
+HISTORY: day 210: commission_booster for narrow_service_mix -> no success; day 196: field_visit for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",open
+105,P0294,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0294 | semi_urban | Hazaribagh, Jharkhand | language: Hindi | partner for 365 days
+STATUS: underperforming; earnings last 7d ₹221, last 28d ₹878 (prev 28d ₹1,093, change -20%); tier median 28d ₹1,777
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 7%; insufficient balance 0%; biometric 5%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 49% of tier median
+HISTORY: day 238: cross_sell_training for narrow_service_mix -> no success; day 217: commission_booster for narrow_service_mix -> no success; day 203: cross_sell_training for narrow_service_mix -> no success
+FACTS: bad_channel=whatsapp, revealed_cause=",open
+106,P0200,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0200 | semi_urban | Bikaner, Rajasthan | language: Hindi | partner for 1052 days
+STATUS: underperforming; earnings last 7d ₹228, last 28d ₹930 (prev 28d ₹1,076, change -14%); tier median 28d ₹1,777
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 6%; insufficient balance 2%; biometric 2%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 52% of tier median
+HISTORY: day 238: cross_sell_training for narrow_service_mix -> no success; day 224: field_visit for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success
+FACTS: revealed_cause=healthy",open
+107,P0115,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0115 | rural | Rewa, Madhya Pradesh | language: Hindi | partner for 1013 days
+STATUS: stable; earnings last 7d ₹670, last 28d ₹1,204 (prev 28d ₹0, change +0%); tier median 28d ₹1,942
+ACTIVITY: active days (28d): 17; days since last txn: 0; services used: 5
+FAILURES 14d: total 4%; insufficient balance 1%; biometric 0%
+RISK: night money-transfer share 4%; transfer value vs own history 0.9x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.95, memory); partner/field officer reported: inactive (day None)
+HISTORY: day 217: field_visit for inactive -> no success; day 196: commission_booster for inactive -> no success; day 182: reactivation_call for inactive -> no success
+FACTS: revealed_cause=inactive",open
+108,P0409,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0409 | rural | Satna, Madhya Pradesh | language: Hindi | partner for 696 days
+STATUS: underperforming; earnings last 7d ₹236, last 28d ₹1,032 (prev 28d ₹1,178, change -12%); tier median 28d ₹1,942
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 8%; insufficient balance 4%; biometric 5%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 53% of tier median
+HISTORY: day 238: field_visit for narrow_service_mix -> no success; day 217: commission_booster for narrow_service_mix -> no success; day 203: cross_sell_training for narrow_service_mix -> no success
+FACTS: bad_channel=whatsapp, revealed_cause=healthy",open
+109,P0199,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0199 | urban | Lucknow, Uttar Pradesh | language: Hindi | partner for 741 days
+STATUS: stable; earnings last 7d ₹534, last 28d ₹2,470 (prev 28d ₹2,990, change -17%); tier median 28d ₹1,621
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 35%; insufficient balance 34%; biometric 3%
+RISK: night money-transfer share 2%; transfer value vs own history 1.1x
+TICKETS: none
+DIAGNOSIS: low_liquidity (confidence 0.95, memory); partner/field officer reported: low_liquidity (day None); 34% of wallet-based transactions failed: insufficient balance
+HISTORY: day 238: liquidity_guidance for low_liquidity -> no success; day 224: field_visit for low_liquidity -> no success; day 210: credit_line_referral for low_liquidity -> no success
+FACTS: revealed_cause=low_liquidity",open
+110,P0497,252,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0497 | urban | Bikaner, Rajasthan | language: Hindi | partner for 888 days
+STATUS: underperforming; earnings last 7d ₹166, last 28d ₹716 (prev 28d ₹791, change -9%); tier median 28d ₹1,621
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 7%; insufficient balance 0%; biometric 31%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: device_issue (confidence 0.91, rules); 31% of AePS withdrawals failed biometric check",open
+111,P0267,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0267 | urban | Patna, Bihar | language: Hindi | partner for 937 days
+STATUS: growing; earnings last 7d ₹274, last 28d ₹1,288 (prev 28d ₹986, change +31%); tier median 28d ₹1,621
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 6%; insufficient balance 1%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 79% of tier median
+HISTORY: day 238: cross_sell_training for narrow_service_mix -> no success; day 224: field_visit for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success
+FACTS: revealed_cause=healthy",open
+112,P0395,252,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0395 | rural | Bhopal, Madhya Pradesh | language: Hindi | partner for 1028 days
+STATUS: stable; earnings last 7d ₹848, last 28d ₹3,502 (prev 28d ₹3,645, change -4%); tier median 28d ₹1,942
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 20%; insufficient balance 1%; biometric 29%
+RISK: night money-transfer share 5%; transfer value vs own history 1.1x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.95, memory); partner/field officer reported: device_issue (day None); 29% of AePS withdrawals failed biometric check; device complaint open",open
+113,P0395,252,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0395 | rural | Bhopal, Madhya Pradesh | language: Hindi | partner for 1028 days
+STATUS: stable; earnings last 7d ₹848, last 28d ₹3,502 (prev 28d ₹3,645, change -4%); tier median 28d ₹1,942
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 20%; insufficient balance 1%; biometric 29%
+RISK: night money-transfer share 5%; transfer value vs own history 1.1x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.95, memory); partner/field officer reported: device_issue (day None); 29% of AePS withdrawals failed biometric check; device complaint open
+HISTORY: day 238: field_visit for device_issue -> no success; day 196: device_troubleshoot for device_issue -> no success; day 182: device_troubleshoot for device_issue -> no success
+FACTS: opted_out=1, revealed_cause=device_issue",open
+114,P0048,252,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0048 | semi_urban | Satna, Madhya Pradesh | language: Hindi | partner for 729 days
+STATUS: stable; earnings last 7d ₹446, last 28d ₹1,872 (prev 28d ₹2,092, change -11%); tier median 28d ₹1,777
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 17%; insufficient balance 1%; biometric 27%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.92, rules); 27% of AePS withdrawals failed biometric check; device complaint open",open
+115,P0583,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0583 | rural | Bardhaman, West Bengal | language: Bengali | partner for 634 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,964
+ACTIVITY: active days (28d): 0; days since last txn: 118; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 118 days
+HISTORY: day 217: commission_booster for inactive -> no success; day 196: reactivation_call for inactive -> no success; day 182: field_visit for inactive -> no success
+FACTS: revealed_cause=inactive",open
+116,P0575,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0575 | semi_urban | Alwar, Rajasthan | language: Hindi | partner for 1055 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,786
+ACTIVITY: active days (28d): 0; days since last txn: 63; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 63 days
+HISTORY: day 238: commission_booster for inactive -> no success; day 224: reactivation_call for inactive -> no success; day 210: field_visit for inactive -> no success
+FACTS: revealed_cause=inactive",open
+117,P0435,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0435 | urban | Dhanbad, Jharkhand | language: Hindi | partner for 387 days
+STATUS: inactive; earnings last 7d ₹0, last 28d ₹0 (prev 28d ₹0, change +0%); tier median 28d ₹1,628
+ACTIVITY: active days (28d): 0; days since last txn: 163; services used: 0
+FAILURES 14d: total 0%; insufficient balance 0%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: inactive (confidence 0.90, rules); no transactions for 163 days
+HISTORY: day 217: commission_booster for inactive -> no success; day 196: reactivation_call for inactive -> no success; day 182: field_visit for inactive -> no success
+FACTS: revealed_cause=inactive",open
+118,P0314,259,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0314 | semi_urban | Hazaribagh, Jharkhand | language: Hindi | partner for 700 days
+STATUS: underperforming; earnings last 7d ₹226, last 28d ₹699 (prev 28d ₹526, change +33%); tier median 28d ₹1,786
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 9%; insufficient balance 2%; biometric 3%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.95, memory); partner/field officer reported: device_issue (day None)",open
+119,P0430,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0430 | semi_urban | Nashik, Maharashtra | language: Marathi | partner for 881 days
+STATUS: underperforming; earnings last 7d ₹160, last 28d ₹609 (prev 28d ₹627, change -3%); tier median 28d ₹1,786
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 8%; insufficient balance 2%; biometric 2%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 34% of tier median
+HISTORY: day 245: cross_sell_training for narrow_service_mix -> no success; day 231: field_visit for narrow_service_mix -> no success; day 217: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=healthy",open
+120,P0015,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0015 | semi_urban | Latur, Maharashtra | language: Marathi | partner for 538 days
+STATUS: underperforming; earnings last 7d ₹90, last 28d ₹428 (prev 28d ₹420, change +2%); tier median 28d ₹1,786
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 8%; insufficient balance 3%; biometric 4%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 24% of tier median
+HISTORY: day 245: cross_sell_training for narrow_service_mix -> no success; day 231: field_visit for narrow_service_mix -> no success; day 217: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=healthy",open
+121,P0192,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0192 | semi_urban | Malda, West Bengal | language: Bengali | partner for 960 days
+STATUS: underperforming; earnings last 7d ₹256, last 28d ₹786 (prev 28d ₹774, change +2%); tier median 28d ₹1,786
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 4%; insufficient balance 0%; biometric 2%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 44% of tier median
+HISTORY: day 245: field_visit for narrow_service_mix -> no success; day 231: field_visit for narrow_service_mix -> no success; day 210: commission_booster for narrow_service_mix -> no success
+FACTS: revealed_cause=healthy",open
+122,P0127,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0127 | rural | Bareilly, Uttar Pradesh | language: Hindi | partner for 525 days
+STATUS: underperforming; earnings last 7d ₹182, last 28d ₹823 (prev 28d ₹1,017, change -19%); tier median 28d ₹1,964
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 9%; insufficient balance 0%; biometric 4%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 2 service(s); earns 42% of tier median
+HISTORY: day 224: field_visit for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success; day 189: cross_sell_training for narrow_service_mix -> no success
+FACTS: bad_channel=whatsapp, revealed_cause=narrow_service_mix",open
+123,P0023,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0023 | semi_urban | Patna, Bihar | language: Hindi | partner for 883 days
+STATUS: underperforming; earnings last 7d ₹150, last 28d ₹665 (prev 28d ₹685, change -3%); tier median 28d ₹1,786
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 1
+FAILURES 14d: total 6%; insufficient balance 0%; biometric 3%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 37% of tier median
+HISTORY: day 224: field_visit for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",open
+124,P0300,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0300 | semi_urban | Bhopal, Madhya Pradesh | language: Hindi | partner for 953 days
+STATUS: underperforming; earnings last 7d ₹175, last 28d ₹731 (prev 28d ₹636, change +15%); tier median 28d ₹1,786
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 2%; insufficient balance 0%; biometric 2%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 2 service(s); earns 41% of tier median
+HISTORY: day 224: field_visit for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",open
+125,P0324,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0324 | urban | Varanasi, Uttar Pradesh | language: Hindi | partner for 657 days
+STATUS: stable; earnings last 7d ₹555, last 28d ₹2,154 (prev 28d ₹2,638, change -18%); tier median 28d ₹1,628
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 34%; insufficient balance 36%; biometric 6%
+RISK: night money-transfer share 1%; transfer value vs own history 1.0x
+TICKETS: none
+DIAGNOSIS: low_liquidity (confidence 0.95, rules); 36% of wallet-based transactions failed: insufficient balance
+HISTORY: day 245: liquidity_guidance for low_liquidity -> no success; day 231: credit_line_referral for low_liquidity -> no success; day 217: credit_line_referral for low_liquidity -> no success",open
+126,P0158,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0158 | semi_urban | Nashik, Maharashtra | language: Marathi | partner for 913 days
+STATUS: declining; earnings last 7d ₹522, last 28d ₹2,491 (prev 28d ₹3,228, change -23%); tier median 28d ₹1,786
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 8%; insufficient balance 1%; biometric 4%
+RISK: night money-transfer share 5%; transfer value vs own history 0.9x
+TICKETS: none
+DIAGNOSIS: demand_decline (confidence 0.50, rules); earnings down 23% vs previous 28 days with no technical fault
+HISTORY: day 245: cross_sell_training for demand_decline -> no success; day 224: commission_booster for demand_decline -> no success; day 203: commission_booster for demand_decline -> no success
+FACTS: bad_channel=whatsapp, revealed_cause=demand_decline",open
+127,P0586,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0586 | urban | Malda, West Bengal | language: Bengali | partner for 1097 days
+STATUS: underperforming; earnings last 7d ₹226, last 28d ₹758 (prev 28d ₹474, change +60%); tier median 28d ₹1,628
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 7%; insufficient balance 1%; biometric 0%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 47% of tier median
+HISTORY: day 224: cross_sell_training for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success; day 182: commission_booster for narrow_service_mix -> no success",open
+128,P0254,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0254 | rural | Dhanbad, Jharkhand | language: Hindi | partner for 1078 days
+STATUS: stable; earnings last 7d ₹366, last 28d ₹1,450 (prev 28d ₹1,615, change -10%); tier median 28d ₹1,964
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 2
+FAILURES 14d: total 5%; insufficient balance 2%; biometric 1%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.70, rules); offers only 2 service(s); earns 74% of tier median
+HISTORY: day 217: commission_booster for narrow_service_mix -> no success; day 203: cross_sell_training for narrow_service_mix -> no success; day 189: field_visit for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",open
+129,P0108,259,rm_followup,medium,3 interventions failed in a row,"PARTNER: P0108 | semi_urban | Gorakhpur, Uttar Pradesh | language: Hindi | partner for 376 days
+STATUS: underperforming; earnings last 7d ₹235, last 28d ₹940 (prev 28d ₹915, change +3%); tier median 28d ₹1,786
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 1
+FAILURES 14d: total 11%; insufficient balance 0%; biometric 6%
+RISK: night money-transfer share 0%; transfer value vs own history 0.0x
+TICKETS: none
+DIAGNOSIS: narrow_service_mix (confidence 0.95, memory); partner/field officer reported: narrow_service_mix (day None); offers only 1 service(s); earns 53% of tier median
+HISTORY: day 224: field_visit for narrow_service_mix -> no success; day 203: commission_booster for narrow_service_mix -> no success; day 182: cross_sell_training for narrow_service_mix -> no success
+FACTS: revealed_cause=narrow_service_mix",open
+130,P0282,259,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0282 | semi_urban | Bardhaman, West Bengal | language: Bengali | partner for 394 days
+STATUS: stable; earnings last 7d ₹278, last 28d ₹1,166 (prev 28d ₹1,256, change -7%); tier median 28d ₹1,786
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 5
+FAILURES 14d: total 12%; insufficient balance 1%; biometric 28%
+RISK: night money-transfer share 0%; transfer value vs own history 1.2x
+TICKETS: none
+DIAGNOSIS: device_issue (confidence 0.88, rules); 28% of AePS withdrawals failed biometric check",open
+131,P0187,259,approval,medium,cost ₹1500 above auto-approval limit ₹500,"PARTNER: P0187 | rural | Hazaribagh, Jharkhand | language: Hindi | partner for 396 days
+STATUS: stable; earnings last 7d ₹302, last 28d ₹1,428 (prev 28d ₹1,754, change -19%); tier median 28d ₹1,964
+ACTIVITY: active days (28d): 28; days since last txn: 0; services used: 4
+FAILURES 14d: total 21%; insufficient balance 0%; biometric 32%
+RISK: night money-transfer share 0%; transfer value vs own history 1.0x
+TICKETS: device_not_working
+DIAGNOSIS: device_issue (confidence 0.97, rules); 32% of AePS withdrawals failed biometric check; device complaint open",open

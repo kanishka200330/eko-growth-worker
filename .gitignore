@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+# your own extra runs (the committed evidence runs are listed explicitly below)
+runs/*
+!runs/demo/
+!runs/chaos_whatsapp_outage/
+!runs/chaos_broken_llm_stale_data/

@@ -1,0 +1,42 @@
+digraph G {
+  rankdir=TB; splines=spline; nodesep=0.4; ranksep=0.45; newrank=true;
+  graph [fontname="Helvetica", fontsize=12, bgcolor="white", pad=0.3];
+  node  [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#F3F4F6", color="#9CA3AF"];
+  edge  [fontname="Helvetica", fontsize=9, color="#6B7280"];
+
+  subgraph cluster_data { label="DATA (synthetic stand-ins for real systems)"; style="rounded,dashed"; color="#9CA3AF"; fontcolor="#374151";
+    txn [label="Transactions\n(daily, by service,\nsuccess / failure reason)"];
+    crm [label="Support tickets\n(CRM)"];
+    prof [label="Partner profiles\n(tier, district, language)"];
+    inbox [label="Partner replies\n(WhatsApp/SMS inbox)"];
+  }
+
+  subgraph cluster_worker { label="AI GROWTH WORKER  —  weekly autonomous cycle (heartbeat)"; style="rounded"; color="#2563EB"; fontcolor="#1E3A8A";
+    mon  [label="1  MONITOR\nKPIs per partner:\nearnings, MoM growth,\nfailures, service mix,\nrisk signals, peer gap", fillcolor="#DBEAFE"];
+    hc   [label="Health check\n(data freshness)", fillcolor="#DBEAFE"];
+    diag [label="2  DIAGNOSE\nrules + evidence\n+ learnt facts\n(+ optional LLM for\nambiguous cases)", fillcolor="#DBEAFE"];
+    plan [label="3  PLAN\nskill library + Thompson\nsampling → personalised\naction plan with target\n& follow-up date", fillcolor="#DBEAFE"];
+    prio [label="Prioritise\n(expected ₹ gain\nunder capacity)", fillcolor="#DBEAFE"];
+    eval [label="5  EVALUATE & ADAPT\nfollow-up after 14–21 days:\ndid the metric move?\n→ update skill stats", fillcolor="#DBEAFE"];
+    ctx  [label="Context engineering\ncompact case card\n(no PII, char budget)", shape=note, fillcolor="#EFF6FF"];
+    llm  [label="Inference harness\noffline | Anthropic |\nOpenAI-compatible | chaos\ntimeout→retry→validate→fallback", shape=note, fillcolor="#EFF6FF"];
+  }
+
+  pol [label="POLICY GATE\n(outside the agent)\nconsent · message cap · cool-down\nbudget · capacity · content safety\nhuman-only causes · approvals\nsigns ALLOW token", fillcolor="#FEF3C7", color="#F59E0B"];
+  gw  [label="4  ACT — CHANNEL GATEWAY\nverifies token · retries+backoff\ncircuit breaker · fallback\nWhatsApp→SMS→IVR · dead letters", fillcolor="#DCFCE7", color="#16A34A"];
+  hum [label="HUMANS (escalation)\nrisk team: fraud review\nsupport: grievances\nsupervisor: approvals\nRM: repeated failures\nops: data alerts", fillcolor="#FFEDD5", color="#F97316"];
+  mem [label="MEMORY (SQLite)\ninterventions · outcomes\nmessages · escalations\nfacts · trace log", shape=cylinder, fillcolor="#F3F4F6"];
+  part [label="Micro-entrepreneurs\n(treatment group)", shape=ellipse, fillcolor="#E0E7FF"];
+  evs [label="EVALUATION\nRCT vs control · ablations\nchaos tests · safety audit\nrelease gates", shape=box3d, fillcolor="#F5F3FF", color="#7C3AED"];
+
+  txn -> mon; crm -> mon; prof -> mon; mon -> hc; hc -> diag; inbox -> diag [label="survey answers,\nSTOP"];
+  diag -> plan; plan -> prio; prio -> pol;
+  diag -> ctx [style=dashed]; ctx -> llm [style=dashed]; llm -> diag [style=dashed, label="validated JSON\nor fallback"];
+  pol -> gw [label="ALLOW + token"]; pol -> hum [label="ESCALATE"]; diag -> hum [label="fraud / grievance"];
+  gw -> part [label="message / call /\nfield visit"]; part -> txn [style=dashed, label="behaviour changes"];
+  part -> inbox [style=dashed];
+  {rank=same; pol; hum;}
+  {rank=same; gw; mem;}
+  gw -> mem [label="every decision\n& message logged"]; mem -> eval; eval -> plan [label="learned\nsuccess rates"];
+  mem -> evs [style=dotted]; hum -> mem [style=dashed, label="case outcome"];
+}

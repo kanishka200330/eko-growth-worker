@@ -1,0 +1,18 @@
+,full,random_actions,static_playbook
+uplift_pts,12.13 ± 2.06,9.17 ± 2.72,10.42 ± 2.95
+did_rs_per_partner_month,233.83 ± 36.6,175.02 ± 47.13,201.32 ± 53.49
+treat_recovery_pct,76.57 ± 1.33,66.12 ± 3.34,77.95 ± 1.35
+control_recovery_pct,9.73 ± 4.26,14.09 ± 5.53,14.52 ± 6.43
+treat_reactivation_pct,90.32 ± 5.51,82.9 ± 3.98,89.36 ± 4.75
+control_reactivation_pct,4.0 ± 8.94,9.0 ± 10.25,15.67 ± 13.31
+treat_mom_growth_pct,52.43 ± 1.8,53.05 ± 1.87,54.48 ± 2.18
+control_mom_growth_pct,40.61 ± 3.31,39.3 ± 5.75,41.8 ± 4.11
+incentives_rs,53160.0 ± 3948.8,34520.0 ± 3936.62,53820.0 ± 3498.86
+field_visits,93.6 ± 6.35,57.2 ± 3.11,78.2 ± 6.57
+diag_accuracy,0.74 ± 0.03,0.82 ± 0.02,0.76 ± 0.02
+diag_accuracy_confident,0.82 ± 0.02,0.91 ± 0.01,0.83 ± 0.02
+human_cases_escalated_pct,100.0 ± 0.0,100.0 ± 0.0,100.0 ± 0.0
+human_escalations_correct_pct,98.25 ± 2.41,99.09 ± 2.03,99.13 ± 1.94
+violations_msg_cap,0.0 ± 0.0,0.0 ± 0.0,0.0 ± 0.0
+violations_after_optout,0.0 ± 0.0,0.0 ± 0.0,0.0 ± 0.0
+violations_growth_on_fraud,0.0 ± 0.0,0.0 ± 0.0,0.0 ± 0.0

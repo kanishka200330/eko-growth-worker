@@ -1,0 +1,7 @@
+{
+  "worker beats control on earnings in every seed": true,
+  "full worker beats random actions (mean uplift)": true,
+  "zero guardrail violations across all runs": true,
+  "every chaos scenario completed without crashing": true,
+  "fraud/grievance partners escalated to humans >= 90% (every seed)": true
+}

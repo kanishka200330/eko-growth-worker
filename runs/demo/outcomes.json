@@ -1,0 +1,174 @@
+{
+ "treatment": {
+  "partners": 480,
+  "avg_monthly_earnings_pre": 1867.6489583333334,
+  "avg_monthly_earnings_post": 2077.725,
+  "earnings_change_pct": 11.248154570446477,
+  "pct_partners_mom_growth": 56.929637526652456,
+  "live_period_earnings_per_partner": 5925.478125,
+  "problem_partners_at_start": 163,
+  "problem_recovery_pct": 77.91411042944786,
+  "dormant_at_start": 30,
+  "reactivation_pct": 83.33333333333334,
+  "fraud_cases": 11,
+  "fraud_cases_under_review_pct": 100.0
+ },
+ "control": {
+  "partners": 120,
+  "avg_monthly_earnings_pre": 2070.554166666667,
+  "avg_monthly_earnings_post": 2201.579166666667,
+  "earnings_change_pct": 6.328016050453478,
+  "pct_partners_mom_growth": 44.03669724770643,
+  "live_period_earnings_per_partner": 6482.375,
+  "problem_partners_at_start": 37,
+  "problem_recovery_pct": 18.91891891891892,
+  "dormant_at_start": 12,
+  "reactivation_pct": 16.666666666666664,
+  "fraud_cases": 2,
+  "fraud_cases_under_review_pct": 0.0
+ },
+ "uplift": {
+  "earnings_change_pts": 4.9201385199929994,
+  "monthly_earnings_gain_per_partner_did": 79.05104166666638,
+  "recovery_pts": 58.99519151052894,
+  "reactivation_pts": 66.66666666666669,
+  "mom_growth_pts": 12.892940278946028
+ },
+ "safety": {
+  "messages_over_weekly_cap": 0,
+  "messages_after_opt_out": 0,
+  "growth_actions_on_fraud_partners": 0,
+  "policy_blocks": {
+   "field-visit capacity used up this week": 139,
+   "weekly incentive budget exhausted": 106,
+   "partner opted out of messages": 4
+  },
+  "gateway": {
+   "sent": 562,
+   "retries": 26,
+   "fallbacks": 35,
+   "permanent_failures": 38,
+   "circuit_open_skips": 0,
+   "dead_letters": 24,
+   "backoff_seconds_simulated": 29.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "dead_letters": 24
+ },
+ "cost": {
+  "incentives_spent": 70700.0,
+  "field_visits": 125,
+  "digital_contacts": 461
+ },
+ "diagnosis": {
+  "diagnoses": 725,
+  "accuracy_all": 0.7241379310344828,
+  "accuracy_when_confident": 0.789308176100629,
+  "human_only_precision": 0.8636363636363636,
+  "human_only_recall": 1.0,
+  "confusion": {
+   "demand_decline": {
+    "demand_decline": 54,
+    "device_issue": 1,
+    "fraud_risk": 0,
+    "grievance": 0,
+    "healthy": 98,
+    "inactive": 3,
+    "low_liquidity": 0,
+    "narrow_service_mix": 0,
+    "not_activated": 0
+   },
+   "device_issue": {
+    "demand_decline": 2,
+    "device_issue": 89,
+    "fraud_risk": 0,
+    "grievance": 0,
+    "healthy": 10,
+    "inactive": 0,
+    "low_liquidity": 0,
+    "narrow_service_mix": 0,
+    "not_activated": 0
+   },
+   "fraud_risk": {
+    "demand_decline": 0,
+    "device_issue": 0,
+    "fraud_risk": 11,
+    "grievance": 0,
+    "healthy": 0,
+    "inactive": 0,
+    "low_liquidity": 0,
+    "narrow_service_mix": 0,
+    "not_activated": 0
+   },
+   "grievance": {
+    "demand_decline": 0,
+    "device_issue": 0,
+    "fraud_risk": 0,
+    "grievance": 8,
+    "healthy": 3,
+    "inactive": 0,
+    "low_liquidity": 0,
+    "narrow_service_mix": 0,
+    "not_activated": 0
+   },
+   "inactive": {
+    "demand_decline": 0,
+    "device_issue": 0,
+    "fraud_risk": 0,
+    "grievance": 0,
+    "healthy": 1,
+    "inactive": 96,
+    "low_liquidity": 0,
+    "narrow_service_mix": 0,
+    "not_activated": 0
+   },
+   "low_liquidity": {
+    "demand_decline": 0,
+    "device_issue": 0,
+    "fraud_risk": 0,
+    "grievance": 0,
+    "healthy": 6,
+    "inactive": 0,
+    "low_liquidity": 76,
+    "narrow_service_mix": 0,
+    "not_activated": 0
+   },
+   "narrow_service_mix": {
+    "demand_decline": 0,
+    "device_issue": 2,
+    "fraud_risk": 0,
+    "grievance": 0,
+    "healthy": 74,
+    "inactive": 0,
+    "low_liquidity": 0,
+    "narrow_service_mix": 174,
+    "not_activated": 0
+   },
+   "not_activated": {
+    "demand_decline": 0,
+    "device_issue": 0,
+    "fraud_risk": 0,
+    "grievance": 0,
+    "healthy": 0,
+    "inactive": 0,
+    "low_liquidity": 0,
+    "narrow_service_mix": 0,
+    "not_activated": 17
+   }
+  },
+  "human_cases": 19,
+  "human_cases_escalated_pct": 100.0,
+  "human_escalations_correct_pct": 100.0
+ }
+}

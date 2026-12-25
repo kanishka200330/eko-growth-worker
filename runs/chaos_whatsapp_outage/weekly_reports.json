@@ -1,0 +1,971 @@
+[
+ {
+  "day": 182,
+  "date": "2026-12-28",
+  "actions": {
+   "liquidity_guidance": 23,
+   "onboarding_kit": 2,
+   "reactivation_call": 11,
+   "field_visit": 11,
+   "cross_sell_training": 33,
+   "device_troubleshoot": 27,
+   "commission_booster": 16,
+   "credit_line_referral": 9,
+   "device_replacement": 1,
+   "diagnostic_survey": 13
+  },
+  "denied": {
+   "field-visit capacity used up this week": 36,
+   "weekly incentive budget exhausted": 7
+  },
+  "escalations": {
+   "fraud_review": 11,
+   "grievance": 8,
+   "approval": 1
+  },
+  "followups": 0,
+  "successes": 0,
+  "surveys": 13,
+  "replies": 0,
+  "opt_outs": 0,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 952918.0,
+   "avg_monthly_earnings": 1985.2458333333334,
+   "pct_mom_growth": 45.614035087719294,
+   "pct_active_28d": 93.75,
+   "status_counts": {
+    "stable": 194,
+    "growing": 129,
+    "underperforming": 99,
+    "declining": 28,
+    "inactive": 22,
+    "never_activated": 8
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 264043.0,
+   "avg_monthly_earnings": 2200.358333333333,
+   "pct_mom_growth": 46.728971962616825,
+   "pct_active_28d": 90.83333333333333,
+   "status_counts": {
+    "stable": 50,
+    "growing": 31,
+    "underperforming": 22,
+    "inactive": 10,
+    "declining": 5,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 146,
+   "retries": 10,
+   "fallbacks": 20,
+   "permanent_failures": 23,
+   "circuit_open_skips": 0,
+   "dead_letters": 3,
+   "backoff_seconds_simulated": 12.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 8000.0,
+  "field_visits": 12,
+  "digital_contacts": 137,
+  "week": 1
+ },
+ {
+  "day": 189,
+  "date": "2027-01-04",
+  "actions": {
+   "cross_sell_training": 4,
+   "device_troubleshoot": 1,
+   "commission_booster": 6,
+   "field_visit": 5,
+   "recognition_message": 2,
+   "diagnostic_survey": 2
+  },
+  "denied": {},
+  "escalations": {},
+  "followups": 0,
+  "successes": 0,
+  "surveys": 2,
+  "replies": 5,
+  "opt_outs": 0,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 948949.0,
+   "avg_monthly_earnings": 1976.9770833333334,
+   "pct_mom_growth": 43.61233480176212,
+   "pct_active_28d": 95.20833333333333,
+   "status_counts": {
+    "stable": 190,
+    "growing": 136,
+    "underperforming": 110,
+    "declining": 21,
+    "inactive": 19,
+    "never_activated": 4
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 264949.5,
+   "avg_monthly_earnings": 2207.9125,
+   "pct_mom_growth": 49.074074074074076,
+   "pct_active_28d": 90.0,
+   "status_counts": {
+    "stable": 53,
+    "growing": 29,
+    "underperforming": 17,
+    "inactive": 10,
+    "declining": 9,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 166,
+   "retries": 10,
+   "fallbacks": 23,
+   "permanent_failures": 26,
+   "circuit_open_skips": 0,
+   "dead_letters": 3,
+   "backoff_seconds_simulated": 12.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 2700.0,
+  "field_visits": 5,
+  "digital_contacts": 15,
+  "week": 2
+ },
+ {
+  "day": 196,
+  "date": "2027-01-11",
+  "actions": {
+   "onboarding_kit": 1,
+   "field_visit": 11,
+   "credit_line_referral": 17,
+   "reactivation_call": 4,
+   "commission_booster": 16,
+   "liquidity_guidance": 2,
+   "device_replacement": 1,
+   "cross_sell_training": 6,
+   "device_troubleshoot": 18,
+   "diagnostic_survey": 12,
+   "recognition_message": 1
+  },
+  "denied": {
+   "field-visit capacity used up this week": 33,
+   "weekly incentive budget exhausted": 9
+  },
+  "escalations": {
+   "approval": 1
+  },
+  "followups": 117,
+  "successes": 38,
+  "surveys": 12,
+  "replies": 1,
+  "opt_outs": 0,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 949209.0,
+   "avg_monthly_earnings": 1977.51875,
+   "pct_mom_growth": 46.13686534216336,
+   "pct_active_28d": 95.20833333333333,
+   "status_counts": {
+    "stable": 186,
+    "growing": 132,
+    "underperforming": 102,
+    "declining": 37,
+    "inactive": 19,
+    "never_activated": 4
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 265393.0,
+   "avg_monthly_earnings": 2211.608333333333,
+   "pct_mom_growth": 43.11926605504588,
+   "pct_active_28d": 90.0,
+   "status_counts": {
+    "stable": 53,
+    "growing": 32,
+    "underperforming": 16,
+    "inactive": 10,
+    "declining": 7,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 255,
+   "retries": 21,
+   "fallbacks": 72,
+   "permanent_failures": 26,
+   "circuit_open_skips": 46,
+   "dead_letters": 3,
+   "backoff_seconds_simulated": 26.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 8000.0,
+  "field_visits": 12,
+  "digital_contacts": 77,
+  "week": 3
+ },
+ {
+  "day": 203,
+  "date": "2027-01-18",
+  "actions": {
+   "field_visit": 12,
+   "cross_sell_training": 17,
+   "reactivation_call": 3,
+   "commission_booster": 11,
+   "credit_line_referral": 2,
+   "diagnostic_survey": 9
+  },
+  "denied": {
+   "field-visit capacity used up this week": 10
+  },
+  "escalations": {
+   "grievance": 1,
+   "approval": 1
+  },
+  "followups": 28,
+  "successes": 6,
+  "surveys": 9,
+  "replies": 7,
+  "opt_outs": 1,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 948855.0,
+   "avg_monthly_earnings": 1976.78125,
+   "pct_mom_growth": 48.78587196467991,
+   "pct_active_28d": 95.83333333333334,
+   "status_counts": {
+    "stable": 188,
+    "growing": 134,
+    "underperforming": 95,
+    "declining": 42,
+    "inactive": 19,
+    "never_activated": 2
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 265900.0,
+   "avg_monthly_earnings": 2215.8333333333335,
+   "pct_mom_growth": 45.87155963302752,
+   "pct_active_28d": 90.0,
+   "status_counts": {
+    "stable": 49,
+    "growing": 34,
+    "underperforming": 17,
+    "inactive": 10,
+    "declining": 8,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 309,
+   "retries": 27,
+   "fallbacks": 108,
+   "permanent_failures": 26,
+   "circuit_open_skips": 79,
+   "dead_letters": 4,
+   "backoff_seconds_simulated": 34.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 6000.0,
+  "field_visits": 12,
+  "digital_contacts": 43,
+  "week": 4
+ },
+ {
+  "day": 210,
+  "date": "2027-01-25",
+  "actions": {
+   "field_visit": 10,
+   "onboarding_kit": 1,
+   "liquidity_guidance": 8,
+   "credit_line_referral": 4,
+   "cross_sell_training": 6,
+   "commission_booster": 10,
+   "recognition_message": 1,
+   "diagnostic_survey": 8,
+   "device_replacement": 2,
+   "device_troubleshoot": 13
+  },
+  "denied": {
+   "field-visit capacity used up this week": 21,
+   "weekly incentive budget exhausted": 1,
+   "partner opted out of messages": 1
+  },
+  "escalations": {
+   "approval": 2
+  },
+  "followups": 67,
+  "successes": 23,
+  "surveys": 8,
+  "replies": 4,
+  "opt_outs": 1,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 950486.0,
+   "avg_monthly_earnings": 1980.1791666666666,
+   "pct_mom_growth": 45.916114790286976,
+   "pct_active_28d": 96.66666666666667,
+   "status_counts": {
+    "stable": 193,
+    "growing": 141,
+    "underperforming": 100,
+    "declining": 28,
+    "inactive": 16,
+    "never_activated": 2
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 266466.0,
+   "avg_monthly_earnings": 2220.55,
+   "pct_mom_growth": 44.03669724770643,
+   "pct_active_28d": 90.83333333333333,
+   "status_counts": {
+    "stable": 49,
+    "growing": 33,
+    "underperforming": 17,
+    "declining": 10,
+    "inactive": 9,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 372,
+   "retries": 31,
+   "fallbacks": 109,
+   "permanent_failures": 27,
+   "circuit_open_skips": 79,
+   "dead_letters": 5,
+   "backoff_seconds_simulated": 38.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 8000.0,
+  "field_visits": 12,
+  "digital_contacts": 52,
+  "week": 5
+ },
+ {
+  "day": 217,
+  "date": "2027-02-01",
+  "actions": {
+   "field_visit": 12,
+   "cross_sell_training": 16,
+   "reactivation_call": 4,
+   "recognition_message": 2,
+   "credit_line_referral": 1,
+   "liquidity_guidance": 3,
+   "diagnostic_survey": 7,
+   "commission_booster": 9
+  },
+  "denied": {
+   "field-visit capacity used up this week": 19,
+   "partner opted out of messages": 3
+  },
+  "escalations": {},
+  "followups": 50,
+  "successes": 8,
+  "surveys": 7,
+  "replies": 4,
+  "opt_outs": 2,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 961652.0,
+   "avg_monthly_earnings": 2003.4416666666666,
+   "pct_mom_growth": 51.98237885462555,
+   "pct_active_28d": 96.45833333333333,
+   "status_counts": {
+    "stable": 188,
+    "growing": 151,
+    "underperforming": 94,
+    "declining": 29,
+    "inactive": 16,
+    "never_activated": 2
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 266092.0,
+   "avg_monthly_earnings": 2217.4333333333334,
+   "pct_mom_growth": 43.11926605504588,
+   "pct_active_28d": 90.83333333333333,
+   "status_counts": {
+    "stable": 53,
+    "growing": 30,
+    "underperforming": 22,
+    "inactive": 9,
+    "declining": 4,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 426,
+   "retries": 34,
+   "fallbacks": 112,
+   "permanent_failures": 30,
+   "circuit_open_skips": 79,
+   "dead_letters": 8,
+   "backoff_seconds_simulated": 41.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 5600.0,
+  "field_visits": 12,
+  "digital_contacts": 45,
+  "week": 6
+ },
+ {
+  "day": 224,
+  "date": "2027-02-08",
+  "actions": {
+   "field_visit": 10,
+   "recognition_message": 5,
+   "diagnostic_survey": 3,
+   "cross_sell_training": 2,
+   "credit_line_referral": 1,
+   "commission_booster": 2,
+   "device_replacement": 1
+  },
+  "denied": {
+   "partner opted out of messages": 1
+  },
+  "escalations": {
+   "grievance": 1,
+   "rm_followup": 17,
+   "approval": 8
+  },
+  "followups": 56,
+  "successes": 21,
+  "surveys": 3,
+  "replies": 2,
+  "opt_outs": 0,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 971554.5,
+   "avg_monthly_earnings": 2024.071875,
+   "pct_mom_growth": 52.735229759299784,
+   "pct_active_28d": 97.5,
+   "status_counts": {
+    "stable": 186,
+    "growing": 160,
+    "underperforming": 95,
+    "declining": 27,
+    "inactive": 10,
+    "never_activated": 2
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 266758.0,
+   "avg_monthly_earnings": 2222.983333333333,
+   "pct_mom_growth": 40.74074074074074,
+   "pct_active_28d": 90.83333333333333,
+   "status_counts": {
+    "stable": 52,
+    "growing": 28,
+    "underperforming": 23,
+    "inactive": 9,
+    "declining": 6,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 450,
+   "retries": 36,
+   "fallbacks": 114,
+   "permanent_failures": 32,
+   "circuit_open_skips": 79,
+   "dead_letters": 10,
+   "backoff_seconds_simulated": 43.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 4900.0,
+  "field_visits": 11,
+  "digital_contacts": 15,
+  "week": 7
+ },
+ {
+  "day": 231,
+  "date": "2027-02-15",
+  "actions": {
+   "reactivation_call": 1,
+   "field_visit": 12,
+   "commission_booster": 2,
+   "credit_line_referral": 1,
+   "diagnostic_survey": 6,
+   "recognition_message": 1
+  },
+  "denied": {
+   "partner opted out of messages": 1
+  },
+  "escalations": {
+   "rm_followup": 27
+  },
+  "followups": 48,
+  "successes": 9,
+  "surveys": 6,
+  "replies": 3,
+  "opt_outs": 2,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 984824.0,
+   "avg_monthly_earnings": 2051.7166666666667,
+   "pct_mom_growth": 54.46623093681917,
+   "pct_active_28d": 97.70833333333333,
+   "status_counts": {
+    "stable": 188,
+    "growing": 169,
+    "underperforming": 84,
+    "declining": 28,
+    "inactive": 10,
+    "never_activated": 1
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 265896.5,
+   "avg_monthly_earnings": 2215.804166666667,
+   "pct_mom_growth": 41.66666666666667,
+   "pct_active_28d": 91.66666666666666,
+   "status_counts": {
+    "stable": 49,
+    "growing": 28,
+    "underperforming": 26,
+    "inactive": 8,
+    "declining": 7,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 473,
+   "retries": 38,
+   "fallbacks": 114,
+   "permanent_failures": 32,
+   "circuit_open_skips": 79,
+   "dead_letters": 12,
+   "backoff_seconds_simulated": 45.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 4000.0,
+  "field_visits": 12,
+  "digital_contacts": 13,
+  "week": 8
+ },
+ {
+  "day": 238,
+  "date": "2027-02-22",
+  "actions": {
+   "recognition_message": 3,
+   "field_visit": 10,
+   "commission_booster": 2,
+   "diagnostic_survey": 2,
+   "device_replacement": 2,
+   "cross_sell_training": 1
+  },
+  "denied": {
+   "partner opted out of messages": 2
+  },
+  "escalations": {
+   "rm_followup": 7,
+   "approval": 2
+  },
+  "followups": 28,
+  "successes": 9,
+  "surveys": 2,
+  "replies": 1,
+  "opt_outs": 1,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 996428.5,
+   "avg_monthly_earnings": 2075.8927083333333,
+   "pct_mom_growth": 56.371490280777536,
+   "pct_active_28d": 98.33333333333333,
+   "status_counts": {
+    "stable": 204,
+    "growing": 165,
+    "underperforming": 82,
+    "declining": 19,
+    "inactive": 9,
+    "never_activated": 1
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 265987.0,
+   "avg_monthly_earnings": 2216.5583333333334,
+   "pct_mom_growth": 47.706422018348626,
+   "pct_active_28d": 91.66666666666666,
+   "status_counts": {
+    "stable": 51,
+    "growing": 27,
+    "underperforming": 25,
+    "inactive": 8,
+    "declining": 7,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 493,
+   "retries": 39,
+   "fallbacks": 114,
+   "permanent_failures": 32,
+   "circuit_open_skips": 79,
+   "dead_letters": 15,
+   "backoff_seconds_simulated": 46.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 6400.0,
+  "field_visits": 12,
+  "digital_contacts": 11,
+  "week": 9
+ },
+ {
+  "day": 245,
+  "date": "2027-03-01",
+  "actions": {
+   "recognition_message": 1,
+   "field_visit": 7,
+   "credit_line_referral": 2,
+   "diagnostic_survey": 5,
+   "liquidity_guidance": 2,
+   "commission_booster": 1,
+   "device_replacement": 1
+  },
+  "denied": {
+   "partner opted out of messages": 1
+  },
+  "escalations": {
+   "grievance": 1,
+   "rm_followup": 14,
+   "approval": 5
+  },
+  "followups": 17,
+  "successes": 2,
+  "surveys": 5,
+  "replies": 3,
+  "opt_outs": 1,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 1010295.5,
+   "avg_monthly_earnings": 2104.782291666667,
+   "pct_mom_growth": 57.543103448275865,
+   "pct_active_28d": 98.33333333333333,
+   "status_counts": {
+    "stable": 190,
+    "growing": 173,
+    "underperforming": 89,
+    "declining": 18,
+    "inactive": 9,
+    "never_activated": 1
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 265736.5,
+   "avg_monthly_earnings": 2214.4708333333333,
+   "pct_mom_growth": 42.201834862385326,
+   "pct_active_28d": 91.66666666666666,
+   "status_counts": {
+    "stable": 48,
+    "growing": 28,
+    "underperforming": 24,
+    "declining": 10,
+    "inactive": 8,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 512,
+   "retries": 40,
+   "fallbacks": 115,
+   "permanent_failures": 33,
+   "circuit_open_skips": 79,
+   "dead_letters": 18,
+   "backoff_seconds_simulated": 47.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 3800.0,
+  "field_visits": 8,
+  "digital_contacts": 14,
+  "week": 10
+ },
+ {
+  "day": 252,
+  "date": "2027-03-08",
+  "actions": {
+   "reactivation_call": 2,
+   "recognition_message": 2,
+   "diagnostic_survey": 8,
+   "cross_sell_training": 2,
+   "device_replacement": 2,
+   "field_visit": 5
+  },
+  "denied": {
+   "partner opted out of messages": 1
+  },
+  "escalations": {
+   "rm_followup": 24,
+   "approval": 3
+  },
+  "followups": 18,
+  "successes": 7,
+  "surveys": 8,
+  "replies": 1,
+  "opt_outs": 1,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 1023086.5,
+   "avg_monthly_earnings": 2131.430208333333,
+   "pct_mom_growth": 56.53104925053534,
+   "pct_active_28d": 98.125,
+   "status_counts": {
+    "stable": 189,
+    "growing": 183,
+    "underperforming": 79,
+    "declining": 19,
+    "inactive": 10
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 266829.0,
+   "avg_monthly_earnings": 2223.575,
+   "pct_mom_growth": 45.87155963302752,
+   "pct_active_28d": 91.66666666666666,
+   "status_counts": {
+    "stable": 43,
+    "growing": 32,
+    "underperforming": 28,
+    "inactive": 8,
+    "declining": 7,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 533,
+   "retries": 41,
+   "fallbacks": 115,
+   "permanent_failures": 33,
+   "circuit_open_skips": 79,
+   "dead_letters": 21,
+   "backoff_seconds_simulated": 48.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 4500.0,
+  "field_visits": 7,
+  "digital_contacts": 17,
+  "week": 11
+ },
+ {
+  "day": 259,
+  "date": "2027-03-15",
+  "actions": {
+   "recognition_message": 2,
+   "cross_sell_training": 2,
+   "field_visit": 4,
+   "diagnostic_survey": 11
+  },
+  "denied": {
+   "partner opted out of messages": 1
+  },
+  "escalations": {
+   "rm_followup": 9
+  },
+  "followups": 15,
+  "successes": 6,
+  "surveys": 11,
+  "replies": 6,
+  "opt_outs": 1,
+  "data_coverage": 1.0,
+  "kpi_treatment": {
+   "partners": 480,
+   "earnings_last_30d": 1037027.5,
+   "avg_monthly_earnings": 2160.4739583333335,
+   "pct_mom_growth": 56.71641791044776,
+   "pct_active_28d": 98.75,
+   "status_counts": {
+    "stable": 194,
+    "growing": 176,
+    "underperforming": 83,
+    "declining": 18,
+    "inactive": 9
+   }
+  },
+  "kpi_control": {
+   "partners": 120,
+   "earnings_last_30d": 268383.5,
+   "avg_monthly_earnings": 2236.5291666666667,
+   "pct_mom_growth": 46.36363636363636,
+   "pct_active_28d": 91.66666666666666,
+   "status_counts": {
+    "stable": 45,
+    "growing": 32,
+    "underperforming": 26,
+    "inactive": 8,
+    "declining": 7,
+    "never_activated": 2
+   }
+  },
+  "gateway": {
+   "sent": 552,
+   "retries": 42,
+   "fallbacks": 116,
+   "permanent_failures": 34,
+   "circuit_open_skips": 79,
+   "dead_letters": 24,
+   "backoff_seconds_simulated": 49.0,
+   "rejected_unsigned": 0
+  },
+  "llm": {
+   "calls": 0,
+   "ok": 0,
+   "fallbacks": 0,
+   "retries": 0,
+   "invalid": 0,
+   "errors": 0,
+   "est_input_tokens": 0,
+   "est_output_tokens": 0,
+   "cache_hits": 0
+  },
+  "incentive_spent": 1200.0,
+  "field_visits": 4,
+  "digital_contacts": 18,
+  "week": 12
+ }
+]

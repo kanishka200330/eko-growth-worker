@@ -1,0 +1,601 @@
+pid,name,shop_name,state,district,tier,language,phone_masked,onboard_day,has_whatsapp,invalid_number,group
+P0001,Joseph Chauhan,Chauhan Cyber Cafe,Maharashtra,Nagpur,semi_urban,Marathi,94XXXXXX21,-694,True,False,treatment
+P0002,Lakshmi Mandal,Mandal General Store,West Bengal,Bardhaman,urban,Bengali,91XXXXXX18,-216,True,False,treatment
+P0003,Imran Roy,Roy Medical Store,Uttar Pradesh,Varanasi,urban,Hindi,92XXXXXX37,-661,True,False,treatment
+P0004,Priya Devi,Devi Photocopy Centre,Maharashtra,Latur,rural,Marathi,95XXXXXX90,-689,True,False,control
+P0005,Nitin Pawar,Pawar General Store,Madhya Pradesh,Panna,rural,Hindi,96XXXXXX24,-203,True,False,treatment
+P0006,Suresh Roy,Roy Photocopy Centre,Uttar Pradesh,Varanasi,urban,Hindi,91XXXXXX86,-673,True,False,treatment
+P0007,Anita Yadav,Yadav General Store,Uttar Pradesh,Varanasi,rural,Hindi,92XXXXXX41,-729,False,False,treatment
+P0008,Pooja Jadhav,Jadhav Photocopy Centre,Madhya Pradesh,Rewa,urban,Hindi,93XXXXXX15,-803,True,False,treatment
+P0009,Seema Das,Das General Store,Uttar Pradesh,Varanasi,urban,Hindi,93XXXXXX82,-698,True,False,treatment
+P0010,Ramesh Yadav,Yadav Cyber Cafe,Madhya Pradesh,Bhopal,semi_urban,Hindi,98XXXXXX60,-118,True,False,treatment
+P0011,Amit Ansari,Ansari Mobile Point,Jharkhand,Dhanbad,rural,Hindi,95XXXXXX78,-429,True,False,control
+P0012,Joseph Sahu,Sahu Digital Seva Kendra,Rajasthan,Bikaner,rural,Hindi,93XXXXXX72,-406,True,False,treatment
+P0013,Rahul Singh,Singh Mobile Point,Rajasthan,Alwar,rural,Hindi,97XXXXXX26,-666,True,False,control
+P0014,Nitin Devi,Devi General Store,West Bengal,Siliguri,semi_urban,Bengali,95XXXXXX62,-191,True,False,treatment
+P0015,Gurpreet Singh,Singh Digital Seva Kendra,Maharashtra,Latur,semi_urban,Marathi,97XXXXXX32,-279,True,False,treatment
+P0016,Priya Mishra,Mishra Mobile Point,Uttar Pradesh,Varanasi,semi_urban,Hindi,98XXXXXX14,-198,True,False,treatment
+P0017,Manoj Patel,Patel Photocopy Centre,Maharashtra,Latur,urban,Marathi,97XXXXXX32,-88,True,False,control
+P0018,Rekha Devi,Devi General Store,Madhya Pradesh,Bhopal,urban,Hindi,98XXXXXX48,-678,True,False,treatment
+P0019,Pooja Prasad,Prasad Mobile Point,Maharashtra,Nagpur,semi_urban,Marathi,92XXXXXX90,-877,True,False,treatment
+P0020,Rahul Jadhav,Jadhav Telecom,Madhya Pradesh,Panna,urban,Hindi,97XXXXXX60,-116,True,False,treatment
+P0021,Ajay Mandal,Mandal Kirana Store,Madhya Pradesh,Rewa,rural,Hindi,94XXXXXX33,-717,True,False,control
+P0022,Imran Patel,Patel General Store,Madhya Pradesh,Panna,rural,Hindi,94XXXXXX28,-131,True,False,treatment
+P0023,Sanjay Mishra,Mishra Cyber Cafe,Bihar,Patna,semi_urban,Hindi,95XXXXXX30,-624,True,False,treatment
+P0024,Rekha Pawar,Pawar Kirana Store,Madhya Pradesh,Rewa,rural,Hindi,96XXXXXX24,-274,True,False,treatment
+P0025,Nitin Gupta,Gupta Cyber Cafe,Maharashtra,Latur,rural,Marathi,95XXXXXX77,-781,True,False,treatment
+P0026,Suresh Yadav,Yadav General Store,Maharashtra,Nashik,semi_urban,Marathi,91XXXXXX98,-892,False,False,control
+P0027,Vikas Das,Das General Store,Madhya Pradesh,Bhopal,semi_urban,Hindi,96XXXXXX58,-335,True,False,control
+P0028,Asha Khan,Khan Medical Store,West Bengal,Siliguri,urban,Bengali,91XXXXXX62,-553,False,False,treatment
+P0029,Ramesh Ansari,Ansari Kirana Store,Madhya Pradesh,Bhopal,semi_urban,Hindi,96XXXXXX66,-244,True,False,treatment
+P0030,Geeta Thakur,Thakur Cyber Cafe,Bihar,Gaya,semi_urban,Hindi,95XXXXXX12,-157,True,False,treatment
+P0031,Priya Sharma,Sharma Digital Seva Kendra,Jharkhand,Ranchi,semi_urban,Hindi,92XXXXXX21,-72,True,False,treatment
+P0032,Joseph Prasad,Prasad Telecom,Uttar Pradesh,Bareilly,rural,Hindi,98XXXXXX45,-881,True,False,treatment
+P0033,Arjun Verma,Verma Telecom,Jharkhand,Hazaribagh,rural,Hindi,93XXXXXX80,-798,False,False,treatment
+P0034,Meena Sahu,Sahu Kirana Store,Jharkhand,Dhanbad,rural,Hindi,96XXXXXX48,-105,False,False,treatment
+P0035,Lakshmi Jadhav,Jadhav General Store,West Bengal,Siliguri,semi_urban,Bengali,94XXXXXX11,-543,True,False,treatment
+P0036,Sunita Patel,Patel Digital Seva Kendra,Uttar Pradesh,Lucknow,rural,Hindi,95XXXXXX32,-420,True,False,treatment
+P0037,Anita Verma,Verma General Store,West Bengal,Siliguri,semi_urban,Bengali,94XXXXXX68,173,True,False,treatment
+P0038,Rahul Sharma,Sharma Digital Seva Kendra,Rajasthan,Bikaner,rural,Hindi,96XXXXXX58,-837,True,False,treatment
+P0039,Amit Das,Das General Store,Bihar,Darbhanga,urban,Hindi,92XXXXXX89,-622,True,False,treatment
+P0040,Sunita Pawar,Pawar Mobile Point,West Bengal,Malda,rural,Bengali,95XXXXXX94,-569,True,False,treatment
+P0041,Ramesh Gupta,Gupta Telecom,West Bengal,Malda,rural,Bengali,97XXXXXX61,-281,True,False,treatment
+P0042,Nitin Mishra,Mishra Mobile Point,Madhya Pradesh,Panna,urban,Hindi,96XXXXXX46,-858,False,False,treatment
+P0043,Amit Jadhav,Jadhav Digital Seva Kendra,Maharashtra,Nagpur,semi_urban,Marathi,96XXXXXX36,-174,False,False,control
+P0044,Meena Singh,Singh Photocopy Centre,Rajasthan,Bikaner,urban,Hindi,95XXXXXX81,-327,True,False,treatment
+P0045,Joseph Mishra,Mishra Medical Store,West Bengal,Malda,semi_urban,Bengali,96XXXXXX60,-387,True,False,treatment
+P0046,Ajay Ansari,Ansari Cyber Cafe,Maharashtra,Nagpur,semi_urban,Marathi,97XXXXXX66,-408,True,False,control
+P0047,Nitin Gupta,Gupta Digital Seva Kendra,Rajasthan,Bikaner,rural,Hindi,96XXXXXX89,-770,False,False,control
+P0048,Amit Roy,Roy Kirana Store,Madhya Pradesh,Satna,semi_urban,Hindi,97XXXXXX26,-477,True,False,treatment
+P0049,Rekha Mandal,Mandal Photocopy Centre,West Bengal,Bardhaman,semi_urban,Bengali,91XXXXXX95,-538,True,False,treatment
+P0050,Manoj Prasad,Prasad Digital Seva Kendra,Maharashtra,Nagpur,urban,Marathi,93XXXXXX76,-811,True,False,treatment
+P0051,Imran Singh,Singh Telecom,Maharashtra,Nashik,semi_urban,Marathi,92XXXXXX97,-779,True,False,treatment
+P0052,Mohan Sahu,Sahu General Store,Rajasthan,Jaipur,semi_urban,Hindi,91XXXXXX73,-721,True,False,treatment
+P0053,Savita Kumar,Kumar Digital Seva Kendra,West Bengal,Siliguri,rural,Bengali,97XXXXXX35,-436,True,False,treatment
+P0054,Neha Khan,Khan Cyber Cafe,Bihar,Patna,semi_urban,Hindi,92XXXXXX49,-799,True,False,treatment
+P0055,Rahul Jadhav,Jadhav Photocopy Centre,Madhya Pradesh,Panna,rural,Hindi,96XXXXXX82,-804,True,False,treatment
+P0056,Vikas Ansari,Ansari Cyber Cafe,Madhya Pradesh,Rewa,rural,Hindi,91XXXXXX35,-563,True,False,treatment
+P0057,Arjun Mishra,Mishra General Store,West Bengal,Siliguri,urban,Bengali,92XXXXXX86,-471,True,False,treatment
+P0058,Farah Mishra,Mishra Kirana Store,Madhya Pradesh,Rewa,semi_urban,Hindi,95XXXXXX43,-873,True,False,treatment
+P0059,Amit Devi,Devi Mobile Point,Bihar,Gaya,urban,Hindi,91XXXXXX36,-233,False,False,treatment
+P0060,Mohan Chauhan,Chauhan Kirana Store,Madhya Pradesh,Panna,semi_urban,Hindi,96XXXXXX72,-517,False,False,treatment
+P0061,Vikas Chauhan,Chauhan Cyber Cafe,West Bengal,Malda,semi_urban,Bengali,96XXXXXX44,-143,False,False,treatment
+P0062,Seema Chauhan,Chauhan Digital Seva Kendra,Uttar Pradesh,Bareilly,semi_urban,Hindi,93XXXXXX77,-266,False,False,control
+P0063,Arjun Sahu,Sahu Telecom,Madhya Pradesh,Bhopal,semi_urban,Hindi,95XXXXXX54,-675,True,False,treatment
+P0064,Sunita Verma,Verma Photocopy Centre,Jharkhand,Ranchi,rural,Hindi,98XXXXXX57,-258,True,False,treatment
+P0065,Kavita Roy,Roy Digital Seva Kendra,Maharashtra,Latur,semi_urban,Marathi,91XXXXXX36,-788,False,False,treatment
+P0066,Neha Khan,Khan General Store,Madhya Pradesh,Rewa,rural,Hindi,94XXXXXX71,-499,True,False,treatment
+P0067,Manoj Prasad,Prasad General Store,West Bengal,Bardhaman,semi_urban,Bengali,95XXXXXX36,-263,True,False,treatment
+P0068,Vikas Yadav,Yadav Medical Store,West Bengal,Bardhaman,rural,Bengali,97XXXXXX95,-525,True,False,treatment
+P0069,Mohan Mandal,Mandal Digital Seva Kendra,Madhya Pradesh,Panna,urban,Hindi,94XXXXXX55,-334,True,False,treatment
+P0070,Kavita Prasad,Prasad Kirana Store,Jharkhand,Ranchi,rural,Hindi,96XXXXXX81,-555,True,False,treatment
+P0071,Imran Patel,Patel Mobile Point,Bihar,Gaya,semi_urban,Hindi,96XXXXXX65,-365,False,False,treatment
+P0072,Neha Patel,Patel General Store,Jharkhand,Ranchi,rural,Hindi,95XXXXXX67,-379,True,False,treatment
+P0073,Rahul Kumar,Kumar Medical Store,Jharkhand,Ranchi,urban,Hindi,91XXXXXX54,-446,True,False,treatment
+P0074,Vikas Kumar,Kumar Medical Store,Jharkhand,Ranchi,semi_urban,Hindi,93XXXXXX89,-148,True,False,control
+P0075,Lakshmi Prasad,Prasad Photocopy Centre,Madhya Pradesh,Rewa,rural,Hindi,96XXXXXX22,-888,True,False,treatment
+P0076,Rakesh Roy,Roy Kirana Store,West Bengal,Siliguri,urban,Bengali,92XXXXXX64,-305,True,False,treatment
+P0077,Geeta Patel,Patel Telecom,Uttar Pradesh,Bareilly,urban,Hindi,93XXXXXX35,-92,True,False,treatment
+P0078,Ajay Mandal,Mandal Mobile Point,Jharkhand,Ranchi,urban,Hindi,94XXXXXX70,-366,True,False,treatment
+P0079,Meena Ansari,Ansari Kirana Store,Maharashtra,Nashik,semi_urban,Marathi,95XXXXXX26,169,True,False,treatment
+P0080,Manoj Mandal,Mandal Medical Store,Rajasthan,Alwar,rural,Hindi,92XXXXXX39,-624,True,False,treatment
+P0081,Arjun Patel,Patel General Store,Rajasthan,Jaipur,rural,Hindi,92XXXXXX55,-631,True,False,treatment
+P0082,Lakshmi Verma,Verma General Store,West Bengal,Bardhaman,urban,Bengali,93XXXXXX46,-550,True,False,treatment
+P0083,Vikas Patel,Patel General Store,Madhya Pradesh,Bhopal,semi_urban,Hindi,91XXXXXX95,-252,True,False,treatment
+P0084,Vikas Chauhan,Chauhan Cyber Cafe,Rajasthan,Alwar,rural,Hindi,96XXXXXX98,-402,True,False,treatment
+P0085,Vikas Mandal,Mandal Medical Store,West Bengal,Bardhaman,urban,Bengali,93XXXXXX51,-219,True,False,treatment
+P0086,Sanjay Kumar,Kumar Kirana Store,West Bengal,Siliguri,semi_urban,Bengali,95XXXXXX81,-444,True,False,treatment
+P0087,Nitin Verma,Verma Kirana Store,Rajasthan,Bikaner,semi_urban,Hindi,92XXXXXX38,-685,True,False,treatment
+P0088,Asha Gupta,Gupta Medical Store,Bihar,Gaya,semi_urban,Hindi,96XXXXXX37,-509,True,False,treatment
+P0089,Nitin Chauhan,Chauhan Kirana Store,Maharashtra,Nagpur,semi_urban,Marathi,93XXXXXX28,-788,False,False,treatment
+P0090,Joseph Gupta,Gupta Telecom,Madhya Pradesh,Bhopal,rural,Hindi,91XXXXXX22,-346,True,False,control
+P0091,Sanjay Mandal,Mandal General Store,Maharashtra,Nagpur,rural,Marathi,96XXXXXX37,-788,True,False,treatment
+P0092,Geeta Verma,Verma Mobile Point,Jharkhand,Dhanbad,urban,Hindi,91XXXXXX70,-874,True,False,control
+P0093,Vikas Kumar,Kumar Photocopy Centre,Uttar Pradesh,Lucknow,semi_urban,Hindi,95XXXXXX52,-588,True,False,treatment
+P0094,Geeta Prasad,Prasad Telecom,Rajasthan,Bikaner,semi_urban,Hindi,93XXXXXX97,-177,True,False,control
+P0095,Ramesh Mishra,Mishra General Store,Jharkhand,Dhanbad,rural,Hindi,93XXXXXX66,-576,True,False,control
+P0096,Sanjay Chauhan,Chauhan Telecom,Maharashtra,Nagpur,urban,Marathi,96XXXXXX14,-263,True,False,treatment
+P0097,Seema Prasad,Prasad Medical Store,Bihar,Patna,rural,Hindi,91XXXXXX34,-556,False,False,treatment
+P0098,Mohan Sahu,Sahu Photocopy Centre,Bihar,Patna,semi_urban,Hindi,95XXXXXX29,-699,True,False,treatment
+P0099,Manoj Mishra,Mishra Medical Store,Bihar,Muzaffarpur,rural,Hindi,92XXXXXX65,-382,True,False,treatment
+P0100,Lakshmi Patel,Patel Photocopy Centre,Uttar Pradesh,Bareilly,rural,Hindi,93XXXXXX69,-691,True,False,control
+P0101,Seema Sahu,Sahu General Store,Madhya Pradesh,Satna,urban,Hindi,97XXXXXX79,-76,True,False,treatment
+P0102,Neha Patel,Patel Telecom,Rajasthan,Alwar,semi_urban,Hindi,93XXXXXX68,-204,True,False,treatment
+P0103,Lakshmi Mishra,Mishra Cyber Cafe,Madhya Pradesh,Rewa,semi_urban,Hindi,93XXXXXX42,162,True,False,treatment
+P0104,Farah Mandal,Mandal General Store,Madhya Pradesh,Panna,semi_urban,Hindi,93XXXXXX27,-427,True,False,control
+P0105,Mohan Roy,Roy Mobile Point,Bihar,Patna,urban,Hindi,94XXXXXX71,-772,True,False,control
+P0106,Ramesh Mandal,Mandal Telecom,Bihar,Gaya,rural,Hindi,93XXXXXX44,-252,True,False,control
+P0107,Savita Sharma,Sharma General Store,West Bengal,Malda,semi_urban,Bengali,96XXXXXX27,-284,True,False,treatment
+P0108,Meena Sharma,Sharma Photocopy Centre,Uttar Pradesh,Gorakhpur,semi_urban,Hindi,93XXXXXX28,-117,True,False,treatment
+P0109,Neha Yadav,Yadav Mobile Point,Maharashtra,Nashik,semi_urban,Marathi,91XXXXXX46,-477,True,False,treatment
+P0110,Pooja Verma,Verma Medical Store,Bihar,Muzaffarpur,semi_urban,Hindi,93XXXXXX31,-232,True,False,treatment
+P0111,Ajay Mandal,Mandal General Store,Maharashtra,Nagpur,urban,Marathi,96XXXXXX94,-439,True,False,treatment
+P0112,Joseph Khan,Khan Kirana Store,West Bengal,Siliguri,urban,Bengali,98XXXXXX76,-324,True,False,treatment
+P0113,Suresh Yadav,Yadav Digital Seva Kendra,West Bengal,Malda,rural,Bengali,93XXXXXX95,-86,True,False,treatment
+P0114,Amit Yadav,Yadav Mobile Point,Madhya Pradesh,Panna,urban,Hindi,93XXXXXX84,-815,True,False,treatment
+P0115,Ajay Roy,Roy Digital Seva Kendra,Madhya Pradesh,Rewa,rural,Hindi,91XXXXXX27,-761,True,False,treatment
+P0116,Vikas Kumar,Kumar Mobile Point,Bihar,Muzaffarpur,urban,Hindi,93XXXXXX98,-224,True,False,control
+P0117,Rahul Devi,Devi Photocopy Centre,Maharashtra,Nagpur,urban,Marathi,92XXXXXX78,-67,True,False,control
+P0118,Seema Yadav,Yadav Telecom,Madhya Pradesh,Rewa,rural,Hindi,93XXXXXX52,-559,True,False,treatment
+P0119,Gurpreet Roy,Roy Photocopy Centre,Jharkhand,Ranchi,semi_urban,Hindi,91XXXXXX15,-243,True,False,treatment
+P0120,Seema Gupta,Gupta Mobile Point,Maharashtra,Nashik,urban,Marathi,91XXXXXX55,-171,True,False,treatment
+P0121,Manoj Sharma,Sharma Medical Store,Rajasthan,Bikaner,rural,Hindi,97XXXXXX39,-759,True,False,treatment
+P0122,Farah Jadhav,Jadhav Medical Store,Rajasthan,Bikaner,semi_urban,Hindi,96XXXXXX76,-284,True,False,control
+P0123,Kavita Chauhan,Chauhan Telecom,Madhya Pradesh,Satna,urban,Hindi,95XXXXXX20,-238,True,False,treatment
+P0124,Vikas Kumar,Kumar Medical Store,Bihar,Muzaffarpur,semi_urban,Hindi,98XXXXXX19,-756,True,False,treatment
+P0125,Vikas Mishra,Mishra General Store,Maharashtra,Nagpur,semi_urban,Marathi,94XXXXXX19,-64,True,False,treatment
+P0126,Meena Mishra,Mishra General Store,Maharashtra,Latur,rural,Marathi,95XXXXXX51,-697,True,False,treatment
+P0127,Deepak Mandal,Mandal General Store,Uttar Pradesh,Bareilly,rural,Hindi,91XXXXXX66,-266,False,False,treatment
+P0128,Lakshmi Pawar,Pawar General Store,West Bengal,Bardhaman,semi_urban,Bengali,95XXXXXX28,-202,False,False,treatment
+P0129,Rekha Mishra,Mishra Digital Seva Kendra,Maharashtra,Latur,rural,Marathi,94XXXXXX61,-682,True,False,treatment
+P0130,Manoj Roy,Roy Kirana Store,Maharashtra,Nagpur,rural,Marathi,96XXXXXX59,-751,True,False,treatment
+P0131,Geeta Khan,Khan Digital Seva Kendra,Jharkhand,Hazaribagh,urban,Hindi,92XXXXXX52,-384,False,False,treatment
+P0132,Imran Das,Das Mobile Point,Madhya Pradesh,Bhopal,semi_urban,Hindi,97XXXXXX33,-74,True,False,treatment
+P0133,Imran Verma,Verma General Store,Maharashtra,Latur,rural,Marathi,92XXXXXX42,-587,True,False,treatment
+P0134,Joseph Mandal,Mandal Telecom,Rajasthan,Alwar,rural,Hindi,98XXXXXX55,-151,False,False,treatment
+P0135,Asha Jadhav,Jadhav General Store,Madhya Pradesh,Rewa,urban,Hindi,93XXXXXX37,-562,True,False,treatment
+P0136,Geeta Kumar,Kumar Cyber Cafe,West Bengal,Siliguri,semi_urban,Bengali,96XXXXXX37,-673,True,False,control
+P0137,Suresh Roy,Roy General Store,Rajasthan,Bikaner,urban,Hindi,94XXXXXX60,-473,True,False,control
+P0138,Farah Mishra,Mishra Cyber Cafe,Madhya Pradesh,Bhopal,semi_urban,Hindi,94XXXXXX90,-592,True,False,control
+P0139,Rakesh Pawar,Pawar Mobile Point,Maharashtra,Latur,semi_urban,Marathi,95XXXXXX82,-139,True,False,treatment
+P0140,Pooja Khan,Khan General Store,Rajasthan,Jaipur,urban,Hindi,96XXXXXX55,-71,True,False,treatment
+P0141,Asha Jadhav,Jadhav Digital Seva Kendra,Madhya Pradesh,Bhopal,semi_urban,Hindi,91XXXXXX26,-529,True,False,control
+P0142,Ramesh Singh,Singh Mobile Point,Jharkhand,Hazaribagh,semi_urban,Hindi,92XXXXXX37,-118,True,False,treatment
+P0143,Rakesh Devi,Devi Photocopy Centre,Jharkhand,Ranchi,semi_urban,Hindi,95XXXXXX78,-211,True,False,treatment
+P0144,Manoj Mishra,Mishra Cyber Cafe,Madhya Pradesh,Bhopal,urban,Hindi,97XXXXXX68,-436,True,False,treatment
+P0145,Meena Sharma,Sharma Digital Seva Kendra,Uttar Pradesh,Bareilly,semi_urban,Hindi,92XXXXXX98,-844,True,False,control
+P0146,Joseph Jadhav,Jadhav General Store,Jharkhand,Ranchi,urban,Hindi,91XXXXXX28,-580,True,False,treatment
+P0147,Priya Prasad,Prasad Kirana Store,Rajasthan,Alwar,rural,Hindi,96XXXXXX96,-639,True,False,treatment
+P0148,Imran Prasad,Prasad Digital Seva Kendra,Rajasthan,Alwar,semi_urban,Hindi,93XXXXXX57,-761,True,False,control
+P0149,Mohan Kumar,Kumar Mobile Point,Uttar Pradesh,Lucknow,semi_urban,Hindi,97XXXXXX58,-358,True,False,treatment
+P0150,Arjun Verma,Verma Digital Seva Kendra,Maharashtra,Nagpur,urban,Marathi,92XXXXXX80,-734,True,False,treatment
+P0151,Asha Gupta,Gupta Digital Seva Kendra,Jharkhand,Hazaribagh,rural,Hindi,94XXXXXX88,-583,True,False,treatment
+P0152,Seema Verma,Verma General Store,Rajasthan,Alwar,urban,Hindi,95XXXXXX84,-890,True,False,control
+P0153,Imran Roy,Roy Digital Seva Kendra,Bihar,Muzaffarpur,semi_urban,Hindi,95XXXXXX98,-185,True,False,treatment
+P0154,Farah Das,Das Kirana Store,Madhya Pradesh,Rewa,semi_urban,Hindi,97XXXXXX36,-822,False,False,treatment
+P0155,Lakshmi Jadhav,Jadhav Mobile Point,Bihar,Gaya,semi_urban,Hindi,98XXXXXX42,-765,True,False,treatment
+P0156,Imran Yadav,Yadav Digital Seva Kendra,Uttar Pradesh,Gorakhpur,urban,Hindi,92XXXXXX25,-626,True,False,treatment
+P0157,Farah Kumar,Kumar Telecom,Bihar,Patna,rural,Hindi,98XXXXXX52,-539,True,False,control
+P0158,Ramesh Roy,Roy General Store,Maharashtra,Nashik,semi_urban,Marathi,91XXXXXX45,-654,False,False,treatment
+P0159,Deepak Roy,Roy General Store,Jharkhand,Ranchi,rural,Hindi,92XXXXXX14,-356,True,False,treatment
+P0160,Ajay Sharma,Sharma Mobile Point,Bihar,Gaya,rural,Hindi,94XXXXXX72,-560,True,False,control
+P0161,Arjun Khan,Khan Digital Seva Kendra,Jharkhand,Dhanbad,rural,Hindi,96XXXXXX89,-290,True,False,control
+P0162,Imran Khan,Khan Medical Store,Madhya Pradesh,Bhopal,urban,Hindi,95XXXXXX85,-115,True,False,control
+P0163,Asha Yadav,Yadav Digital Seva Kendra,West Bengal,Siliguri,urban,Bengali,97XXXXXX76,-79,True,False,control
+P0164,Kavita Kumar,Kumar Kirana Store,Uttar Pradesh,Bareilly,rural,Hindi,96XXXXXX21,-710,True,False,treatment
+P0165,Sanjay Das,Das Telecom,Madhya Pradesh,Bhopal,semi_urban,Hindi,96XXXXXX46,-610,True,False,control
+P0166,Ramesh Devi,Devi Digital Seva Kendra,Madhya Pradesh,Bhopal,semi_urban,Hindi,94XXXXXX59,-412,True,False,treatment
+P0167,Suresh Devi,Devi Photocopy Centre,Rajasthan,Jaipur,semi_urban,Hindi,93XXXXXX93,-478,True,False,treatment
+P0168,Gurpreet Mishra,Mishra Kirana Store,Bihar,Gaya,semi_urban,Hindi,98XXXXXX87,-893,True,False,treatment
+P0169,Asha Thakur,Thakur Telecom,Rajasthan,Bikaner,rural,Hindi,94XXXXXX57,-858,True,False,control
+P0170,Lakshmi Prasad,Prasad Mobile Point,Jharkhand,Hazaribagh,urban,Hindi,93XXXXXX84,-347,True,False,treatment
+P0171,Priya Gupta,Gupta Digital Seva Kendra,Bihar,Darbhanga,semi_urban,Hindi,92XXXXXX28,-677,True,False,treatment
+P0172,Asha Thakur,Thakur Cyber Cafe,Jharkhand,Ranchi,semi_urban,Hindi,96XXXXXX33,-700,False,False,control
+P0173,Neha Gupta,Gupta Kirana Store,Maharashtra,Nagpur,semi_urban,Marathi,93XXXXXX45,-769,False,False,treatment
+P0174,Mohan Ansari,Ansari Mobile Point,West Bengal,Siliguri,rural,Bengali,94XXXXXX93,-888,False,False,treatment
+P0175,Neha Das,Das Telecom,Uttar Pradesh,Bareilly,rural,Hindi,98XXXXXX71,-293,True,False,treatment
+P0176,Deepak Mandal,Mandal Cyber Cafe,Maharashtra,Latur,semi_urban,Marathi,94XXXXXX87,-228,False,False,treatment
+P0177,Amit Patel,Patel Mobile Point,Maharashtra,Nashik,urban,Marathi,97XXXXXX33,-714,True,False,control
+P0178,Rahul Sharma,Sharma Digital Seva Kendra,West Bengal,Siliguri,urban,Bengali,93XXXXXX46,-130,True,False,treatment
+P0179,Lakshmi Singh,Singh Cyber Cafe,Rajasthan,Bikaner,semi_urban,Hindi,95XXXXXX38,-761,True,False,treatment
+P0180,Pooja Yadav,Yadav Medical Store,West Bengal,Bardhaman,rural,Bengali,97XXXXXX28,-387,True,False,control
+P0181,Meena Khan,Khan Telecom,Maharashtra,Nagpur,urban,Marathi,97XXXXXX38,-836,True,False,treatment
+P0182,Seema Mandal,Mandal Telecom,Maharashtra,Latur,urban,Marathi,94XXXXXX52,-653,True,False,treatment
+P0183,Rahul Pawar,Pawar Kirana Store,Madhya Pradesh,Satna,urban,Hindi,96XXXXXX74,-393,True,False,control
+P0184,Sunita Roy,Roy Cyber Cafe,Jharkhand,Hazaribagh,semi_urban,Hindi,94XXXXXX80,-255,True,False,treatment
+P0185,Amit Gupta,Gupta Photocopy Centre,Madhya Pradesh,Satna,urban,Hindi,95XXXXXX73,-234,True,False,treatment
+P0186,Anita Gupta,Gupta Mobile Point,Rajasthan,Bikaner,rural,Hindi,96XXXXXX64,-68,True,False,treatment
+P0187,Asha Sharma,Sharma Digital Seva Kendra,Jharkhand,Hazaribagh,rural,Hindi,96XXXXXX27,-137,True,False,treatment
+P0188,Asha Sahu,Sahu Medical Store,Bihar,Muzaffarpur,rural,Hindi,98XXXXXX52,-313,False,False,treatment
+P0189,Kavita Mandal,Mandal Telecom,Maharashtra,Nashik,rural,Marathi,92XXXXXX33,-620,True,False,treatment
+P0190,Priya Yadav,Yadav Telecom,Maharashtra,Latur,rural,Marathi,97XXXXXX96,-552,False,False,treatment
+P0191,Kavita Devi,Devi Mobile Point,Bihar,Muzaffarpur,rural,Hindi,96XXXXXX29,-746,True,False,treatment
+P0192,Ajay Thakur,Thakur Telecom,West Bengal,Malda,semi_urban,Bengali,95XXXXXX94,-701,True,False,treatment
+P0193,Sanjay Sahu,Sahu General Store,Maharashtra,Nashik,rural,Marathi,91XXXXXX82,-833,True,False,treatment
+P0194,Savita Singh,Singh Medical Store,Rajasthan,Jaipur,semi_urban,Hindi,94XXXXXX11,-896,True,False,control
+P0195,Farah Prasad,Prasad Telecom,Madhya Pradesh,Rewa,rural,Hindi,96XXXXXX76,-700,True,False,treatment
+P0196,Asha Mishra,Mishra Kirana Store,Maharashtra,Nagpur,semi_urban,Marathi,91XXXXXX89,146,True,False,treatment
+P0197,Seema Verma,Verma Photocopy Centre,Madhya Pradesh,Satna,rural,Hindi,96XXXXXX51,-267,False,False,treatment
+P0198,Farah Sharma,Sharma General Store,Jharkhand,Dhanbad,rural,Hindi,95XXXXXX11,-463,True,False,treatment
+P0199,Priya Kumar,Kumar Digital Seva Kendra,Uttar Pradesh,Lucknow,urban,Hindi,94XXXXXX70,-489,True,False,treatment
+P0200,Pooja Kumar,Kumar General Store,Rajasthan,Bikaner,semi_urban,Hindi,96XXXXXX12,-800,True,False,treatment
+P0201,Amit Ansari,Ansari Telecom,Rajasthan,Jaipur,urban,Hindi,98XXXXXX20,-92,True,False,control
+P0202,Neha Kumar,Kumar General Store,Uttar Pradesh,Varanasi,semi_urban,Hindi,92XXXXXX58,-460,False,False,treatment
+P0203,Meena Devi,Devi Telecom,Rajasthan,Bikaner,semi_urban,Hindi,93XXXXXX40,-797,True,False,treatment
+P0204,Rekha Khan,Khan Digital Seva Kendra,West Bengal,Malda,rural,Bengali,92XXXXXX19,-320,True,False,treatment
+P0205,Rakesh Sahu,Sahu Mobile Point,Rajasthan,Bikaner,semi_urban,Hindi,96XXXXXX30,-266,True,False,treatment
+P0206,Manoj Khan,Khan Photocopy Centre,Uttar Pradesh,Lucknow,rural,Hindi,96XXXXXX63,-124,True,False,control
+P0207,Ramesh Das,Das Photocopy Centre,Rajasthan,Bikaner,urban,Hindi,91XXXXXX77,-165,True,False,treatment
+P0208,Seema Ansari,Ansari Photocopy Centre,Rajasthan,Alwar,urban,Hindi,91XXXXXX84,-454,True,False,treatment
+P0209,Kavita Ansari,Ansari Kirana Store,Uttar Pradesh,Varanasi,urban,Hindi,91XXXXXX26,-688,False,False,treatment
+P0210,Anita Mandal,Mandal Photocopy Centre,Uttar Pradesh,Varanasi,rural,Hindi,95XXXXXX26,-454,True,False,treatment
+P0211,Neha Ansari,Ansari Kirana Store,Madhya Pradesh,Rewa,rural,Hindi,93XXXXXX67,-824,True,False,treatment
+P0212,Anita Ansari,Ansari Medical Store,Jharkhand,Dhanbad,rural,Hindi,95XXXXXX85,-330,False,False,treatment
+P0213,Ramesh Jadhav,Jadhav Kirana Store,Madhya Pradesh,Satna,rural,Hindi,91XXXXXX20,-793,True,False,treatment
+P0214,Arjun Khan,Khan Photocopy Centre,Uttar Pradesh,Lucknow,semi_urban,Hindi,98XXXXXX44,-530,True,True,treatment
+P0215,Rekha Devi,Devi General Store,West Bengal,Bardhaman,urban,Bengali,94XXXXXX42,-156,True,False,control
+P0216,Geeta Sahu,Sahu Telecom,Uttar Pradesh,Bareilly,rural,Hindi,93XXXXXX14,-529,True,False,treatment
+P0217,Rahul Patel,Patel Mobile Point,Rajasthan,Jaipur,urban,Hindi,94XXXXXX30,-153,True,False,treatment
+P0218,Gurpreet Khan,Khan Photocopy Centre,Rajasthan,Jaipur,urban,Hindi,96XXXXXX44,-157,True,False,treatment
+P0219,Kavita Chauhan,Chauhan Kirana Store,Rajasthan,Jaipur,rural,Hindi,94XXXXXX12,-88,True,False,treatment
+P0220,Amit Jadhav,Jadhav Photocopy Centre,Madhya Pradesh,Rewa,urban,Hindi,97XXXXXX38,-416,True,False,treatment
+P0221,Arjun Yadav,Yadav Cyber Cafe,Jharkhand,Dhanbad,urban,Hindi,94XXXXXX26,-800,True,False,treatment
+P0222,Mohan Thakur,Thakur Kirana Store,Maharashtra,Nagpur,rural,Marathi,93XXXXXX71,-103,True,False,treatment
+P0223,Savita Gupta,Gupta Kirana Store,West Bengal,Bardhaman,semi_urban,Bengali,94XXXXXX74,-172,False,False,treatment
+P0224,Ajay Mishra,Mishra Kirana Store,Bihar,Gaya,semi_urban,Hindi,96XXXXXX46,-375,True,False,treatment
+P0225,Sunita Sahu,Sahu Mobile Point,Rajasthan,Alwar,semi_urban,Hindi,94XXXXXX47,-643,True,False,treatment
+P0226,Pooja Chauhan,Chauhan Telecom,Bihar,Darbhanga,rural,Hindi,96XXXXXX37,-708,True,False,control
+P0227,Nitin Patel,Patel Cyber Cafe,Bihar,Darbhanga,semi_urban,Hindi,92XXXXXX18,-545,True,False,control
+P0228,Ajay Thakur,Thakur Telecom,Madhya Pradesh,Bhopal,semi_urban,Hindi,95XXXXXX56,-753,True,False,treatment
+P0229,Arjun Thakur,Thakur Photocopy Centre,Bihar,Gaya,urban,Hindi,93XXXXXX71,-143,True,False,treatment
+P0230,Imran Sharma,Sharma Digital Seva Kendra,Rajasthan,Jaipur,urban,Hindi,98XXXXXX78,-559,True,False,treatment
+P0231,Joseph Verma,Verma Photocopy Centre,Uttar Pradesh,Varanasi,rural,Hindi,91XXXXXX20,-810,True,False,treatment
+P0232,Geeta Das,Das Medical Store,Maharashtra,Latur,semi_urban,Marathi,96XXXXXX13,-329,True,False,treatment
+P0233,Ramesh Sahu,Sahu General Store,Rajasthan,Alwar,urban,Hindi,93XXXXXX27,-610,True,False,control
+P0234,Pooja Sahu,Sahu Telecom,Maharashtra,Nagpur,urban,Marathi,92XXXXXX49,-403,True,False,treatment
+P0235,Amit Patel,Patel Digital Seva Kendra,Maharashtra,Nashik,rural,Marathi,97XXXXXX43,-561,False,False,treatment
+P0236,Nitin Singh,Singh Mobile Point,West Bengal,Bardhaman,rural,Bengali,93XXXXXX55,154,True,False,treatment
+P0237,Nitin Khan,Khan General Store,Uttar Pradesh,Bareilly,semi_urban,Hindi,94XXXXXX21,-659,True,False,control
+P0238,Sunita Sahu,Sahu General Store,Maharashtra,Latur,rural,Marathi,97XXXXXX60,-381,True,False,treatment
+P0239,Seema Khan,Khan Digital Seva Kendra,Rajasthan,Alwar,semi_urban,Hindi,95XXXXXX97,-310,True,False,treatment
+P0240,Sanjay Prasad,Prasad Cyber Cafe,Bihar,Gaya,urban,Hindi,94XXXXXX71,-349,False,False,treatment
+P0241,Suresh Pawar,Pawar Kirana Store,Rajasthan,Alwar,semi_urban,Hindi,97XXXXXX77,-672,True,False,treatment
+P0242,Pooja Chauhan,Chauhan Medical Store,Uttar Pradesh,Lucknow,rural,Hindi,92XXXXXX90,-350,True,False,treatment
+P0243,Sunita Roy,Roy Kirana Store,Maharashtra,Nashik,semi_urban,Marathi,92XXXXXX88,-283,True,False,treatment
+P0244,Arjun Prasad,Prasad Mobile Point,Bihar,Gaya,semi_urban,Hindi,97XXXXXX51,-652,True,False,treatment
+P0245,Rekha Jadhav,Jadhav Kirana Store,Uttar Pradesh,Lucknow,rural,Hindi,96XXXXXX13,-452,True,False,control
+P0246,Joseph Thakur,Thakur Telecom,Rajasthan,Jaipur,semi_urban,Hindi,91XXXXXX13,-105,False,False,treatment
+P0247,Manoj Pawar,Pawar Kirana Store,Uttar Pradesh,Lucknow,rural,Hindi,94XXXXXX49,-409,True,False,treatment
+P0248,Anita Patel,Patel Cyber Cafe,Bihar,Gaya,semi_urban,Hindi,95XXXXXX55,-855,True,False,treatment
+P0249,Deepak Sahu,Sahu Digital Seva Kendra,Madhya Pradesh,Rewa,urban,Hindi,98XXXXXX15,-477,True,False,control
+P0250,Ramesh Prasad,Prasad Photocopy Centre,Uttar Pradesh,Varanasi,semi_urban,Hindi,97XXXXXX61,-504,True,False,control
+P0251,Gurpreet Singh,Singh Cyber Cafe,Uttar Pradesh,Bareilly,semi_urban,Hindi,96XXXXXX10,-674,True,False,treatment
+P0252,Deepak Patel,Patel Medical Store,Bihar,Patna,semi_urban,Hindi,98XXXXXX35,-105,True,False,treatment
+P0253,Vikas Ansari,Ansari Photocopy Centre,Maharashtra,Nagpur,rural,Marathi,96XXXXXX33,-665,True,False,treatment
+P0254,Deepak Jadhav,Jadhav Photocopy Centre,Jharkhand,Dhanbad,rural,Hindi,94XXXXXX37,-819,True,False,treatment
+P0255,Mohan Patel,Patel General Store,Madhya Pradesh,Rewa,rural,Hindi,96XXXXXX13,-198,True,False,treatment
+P0256,Suresh Sharma,Sharma Cyber Cafe,Maharashtra,Latur,semi_urban,Marathi,91XXXXXX87,-75,True,False,treatment
+P0257,Sanjay Mishra,Mishra Photocopy Centre,Bihar,Darbhanga,rural,Hindi,96XXXXXX92,-831,True,False,treatment
+P0258,Meena Sahu,Sahu Telecom,Uttar Pradesh,Bareilly,urban,Hindi,91XXXXXX65,-694,True,False,treatment
+P0259,Ajay Pawar,Pawar General Store,Rajasthan,Jaipur,semi_urban,Hindi,96XXXXXX52,-430,True,False,treatment
+P0260,Seema Gupta,Gupta Kirana Store,Maharashtra,Nashik,rural,Marathi,97XXXXXX82,-709,True,False,treatment
+P0261,Rekha Roy,Roy Digital Seva Kendra,Madhya Pradesh,Panna,rural,Hindi,97XXXXXX90,-415,False,False,treatment
+P0262,Ajay Sahu,Sahu Photocopy Centre,Madhya Pradesh,Rewa,urban,Hindi,96XXXXXX35,-464,True,False,treatment
+P0263,Lakshmi Prasad,Prasad Cyber Cafe,Madhya Pradesh,Bhopal,rural,Hindi,92XXXXXX29,-584,True,False,control
+P0264,Asha Ansari,Ansari Digital Seva Kendra,Maharashtra,Nagpur,rural,Marathi,94XXXXXX45,-417,True,False,treatment
+P0265,Amit Roy,Roy General Store,Rajasthan,Jaipur,rural,Hindi,93XXXXXX24,-467,True,False,control
+P0266,Rekha Prasad,Prasad Photocopy Centre,Maharashtra,Nagpur,rural,Marathi,92XXXXXX51,-426,False,False,control
+P0267,Anita Singh,Singh Digital Seva Kendra,Bihar,Patna,urban,Hindi,92XXXXXX20,-685,True,False,treatment
+P0268,Savita Roy,Roy Photocopy Centre,Maharashtra,Latur,rural,Marathi,98XXXXXX30,-748,True,False,treatment
+P0269,Rekha Pawar,Pawar Cyber Cafe,Jharkhand,Hazaribagh,rural,Hindi,92XXXXXX87,-607,True,False,control
+P0270,Mohan Sahu,Sahu Medical Store,West Bengal,Bardhaman,urban,Bengali,96XXXXXX70,-228,True,False,treatment
+P0271,Amit Thakur,Thakur Telecom,Rajasthan,Bikaner,semi_urban,Hindi,98XXXXXX69,-675,True,False,treatment
+P0272,Rakesh Mishra,Mishra Telecom,Bihar,Darbhanga,rural,Hindi,94XXXXXX22,-662,True,False,treatment
+P0273,Priya Pawar,Pawar Kirana Store,Uttar Pradesh,Bareilly,semi_urban,Hindi,95XXXXXX34,-785,True,False,treatment
+P0274,Asha Verma,Verma Telecom,Jharkhand,Hazaribagh,urban,Hindi,96XXXXXX88,-61,True,False,control
+P0275,Geeta Das,Das Mobile Point,Bihar,Darbhanga,semi_urban,Hindi,95XXXXXX10,-510,False,False,treatment
+P0276,Lakshmi Sharma,Sharma General Store,Madhya Pradesh,Rewa,semi_urban,Hindi,94XXXXXX92,-356,True,False,treatment
+P0277,Seema Pawar,Pawar Cyber Cafe,Uttar Pradesh,Bareilly,rural,Hindi,91XXXXXX73,-280,True,False,treatment
+P0278,Ramesh Patel,Patel Telecom,Jharkhand,Dhanbad,semi_urban,Hindi,93XXXXXX81,-390,False,False,control
+P0279,Deepak Jadhav,Jadhav Mobile Point,Maharashtra,Nagpur,urban,Marathi,98XXXXXX15,-812,False,False,treatment
+P0280,Asha Das,Das Mobile Point,Maharashtra,Latur,urban,Marathi,97XXXXXX22,-209,True,False,treatment
+P0281,Imran Pawar,Pawar Mobile Point,Uttar Pradesh,Varanasi,semi_urban,Hindi,95XXXXXX93,-601,True,False,treatment
+P0282,Asha Ansari,Ansari Cyber Cafe,West Bengal,Bardhaman,semi_urban,Bengali,95XXXXXX46,-135,True,False,treatment
+P0283,Asha Verma,Verma Kirana Store,Jharkhand,Hazaribagh,rural,Hindi,91XXXXXX85,-828,True,False,treatment
+P0284,Priya Singh,Singh Mobile Point,Uttar Pradesh,Varanasi,semi_urban,Hindi,98XXXXXX97,-698,True,False,control
+P0285,Rekha Sharma,Sharma Digital Seva Kendra,West Bengal,Malda,urban,Bengali,98XXXXXX55,-859,True,False,treatment
+P0286,Mohan Gupta,Gupta Telecom,Jharkhand,Dhanbad,rural,Hindi,91XXXXXX16,-814,True,False,control
+P0287,Kavita Singh,Singh Mobile Point,West Bengal,Malda,rural,Bengali,96XXXXXX53,-720,True,False,treatment
+P0288,Kavita Das,Das Mobile Point,Bihar,Muzaffarpur,semi_urban,Hindi,94XXXXXX51,-765,True,False,treatment
+P0289,Sanjay Thakur,Thakur Mobile Point,Uttar Pradesh,Varanasi,semi_urban,Hindi,91XXXXXX25,-298,False,False,control
+P0290,Manoj Mandal,Mandal Cyber Cafe,Jharkhand,Hazaribagh,urban,Hindi,93XXXXXX72,164,True,False,treatment
+P0291,Rahul Pawar,Pawar Mobile Point,Bihar,Muzaffarpur,rural,Hindi,93XXXXXX44,-191,True,False,control
+P0292,Rekha Prasad,Prasad Cyber Cafe,Madhya Pradesh,Panna,rural,Hindi,94XXXXXX20,-244,True,False,treatment
+P0293,Sunita Yadav,Yadav General Store,West Bengal,Malda,urban,Bengali,98XXXXXX33,-665,True,False,treatment
+P0294,Rakesh Mandal,Mandal Photocopy Centre,Jharkhand,Hazaribagh,semi_urban,Hindi,94XXXXXX63,-113,False,False,treatment
+P0295,Gurpreet Verma,Verma Telecom,Bihar,Muzaffarpur,semi_urban,Hindi,95XXXXXX68,-772,False,False,treatment
+P0296,Deepak Devi,Devi Digital Seva Kendra,Uttar Pradesh,Bareilly,urban,Hindi,96XXXXXX95,-209,True,False,treatment
+P0297,Kavita Yadav,Yadav Telecom,Uttar Pradesh,Lucknow,urban,Hindi,97XXXXXX79,-899,True,False,treatment
+P0298,Seema Gupta,Gupta Telecom,Jharkhand,Ranchi,urban,Hindi,95XXXXXX13,-475,False,False,treatment
+P0299,Vikas Yadav,Yadav General Store,Madhya Pradesh,Panna,urban,Hindi,92XXXXXX35,-429,True,False,treatment
+P0300,Priya Sahu,Sahu Medical Store,Madhya Pradesh,Bhopal,semi_urban,Hindi,93XXXXXX76,-694,True,False,treatment
+P0301,Joseph Singh,Singh Digital Seva Kendra,Bihar,Darbhanga,semi_urban,Hindi,93XXXXXX20,-610,True,False,control
+P0302,Manoj Singh,Singh Digital Seva Kendra,Uttar Pradesh,Bareilly,rural,Hindi,93XXXXXX81,-243,True,False,control
+P0303,Nitin Mandal,Mandal Digital Seva Kendra,Jharkhand,Ranchi,urban,Hindi,96XXXXXX95,158,True,False,treatment
+P0304,Anita Ansari,Ansari Digital Seva Kendra,Maharashtra,Nagpur,urban,Marathi,93XXXXXX39,-322,True,False,treatment
+P0305,Savita Patel,Patel Photocopy Centre,West Bengal,Malda,semi_urban,Bengali,92XXXXXX91,-66,True,False,treatment
+P0306,Manoj Mishra,Mishra Kirana Store,Madhya Pradesh,Rewa,semi_urban,Hindi,98XXXXXX71,-582,True,False,treatment
+P0307,Ajay Chauhan,Chauhan General Store,Jharkhand,Ranchi,semi_urban,Hindi,93XXXXXX86,-461,True,False,control
+P0308,Arjun Kumar,Kumar Digital Seva Kendra,West Bengal,Malda,semi_urban,Bengali,93XXXXXX10,-377,True,False,treatment
+P0309,Deepak Pawar,Pawar Digital Seva Kendra,Uttar Pradesh,Bareilly,rural,Hindi,95XXXXXX57,-74,False,False,treatment
+P0310,Vikas Sahu,Sahu Telecom,Jharkhand,Hazaribagh,urban,Hindi,92XXXXXX83,-687,True,False,treatment
+P0311,Sunita Yadav,Yadav Cyber Cafe,Maharashtra,Nashik,semi_urban,Marathi,98XXXXXX17,-224,True,False,treatment
+P0312,Mohan Mishra,Mishra General Store,Maharashtra,Nashik,semi_urban,Marathi,97XXXXXX29,-697,True,False,treatment
+P0313,Pooja Mishra,Mishra Medical Store,Madhya Pradesh,Bhopal,semi_urban,Hindi,95XXXXXX39,-789,True,False,treatment
+P0314,Geeta Khan,Khan General Store,Jharkhand,Hazaribagh,semi_urban,Hindi,95XXXXXX14,-441,True,False,treatment
+P0315,Kavita Prasad,Prasad Photocopy Centre,Uttar Pradesh,Bareilly,semi_urban,Hindi,95XXXXXX87,-595,True,False,treatment
+P0316,Lakshmi Roy,Roy Digital Seva Kendra,West Bengal,Bardhaman,urban,Bengali,92XXXXXX28,-387,True,False,control
+P0317,Joseph Roy,Roy Medical Store,Rajasthan,Bikaner,urban,Hindi,91XXXXXX81,-95,True,False,treatment
+P0318,Amit Kumar,Kumar Cyber Cafe,West Bengal,Malda,semi_urban,Bengali,93XXXXXX27,-212,True,False,treatment
+P0319,Lakshmi Sharma,Sharma Telecom,Rajasthan,Jaipur,rural,Hindi,98XXXXXX50,-776,True,False,treatment
+P0320,Amit Gupta,Gupta Telecom,Uttar Pradesh,Varanasi,urban,Hindi,96XXXXXX62,-613,True,False,treatment
+P0321,Priya Yadav,Yadav Photocopy Centre,Bihar,Gaya,urban,Hindi,95XXXXXX62,-94,True,False,control
+P0322,Priya Jadhav,Jadhav Telecom,Bihar,Muzaffarpur,rural,Hindi,97XXXXXX89,-889,True,False,treatment
+P0323,Gurpreet Kumar,Kumar Mobile Point,Bihar,Darbhanga,semi_urban,Hindi,95XXXXXX76,-417,True,False,treatment
+P0324,Vikas Chauhan,Chauhan Photocopy Centre,Uttar Pradesh,Varanasi,urban,Hindi,97XXXXXX33,-398,True,False,treatment
+P0325,Anita Devi,Devi Cyber Cafe,West Bengal,Malda,urban,Bengali,95XXXXXX11,-788,False,False,treatment
+P0326,Deepak Verma,Verma Digital Seva Kendra,West Bengal,Bardhaman,rural,Bengali,92XXXXXX78,-105,False,False,treatment
+P0327,Meena Roy,Roy Photocopy Centre,West Bengal,Siliguri,rural,Bengali,95XXXXXX90,-885,True,False,control
+P0328,Joseph Singh,Singh Photocopy Centre,Uttar Pradesh,Lucknow,urban,Hindi,91XXXXXX54,-592,True,False,treatment
+P0329,Kavita Roy,Roy Mobile Point,Jharkhand,Ranchi,rural,Hindi,93XXXXXX30,-554,True,False,treatment
+P0330,Imran Chauhan,Chauhan Cyber Cafe,Uttar Pradesh,Bareilly,rural,Hindi,96XXXXXX84,-746,True,False,treatment
+P0331,Neha Sharma,Sharma Cyber Cafe,Uttar Pradesh,Lucknow,semi_urban,Hindi,93XXXXXX22,-220,True,False,treatment
+P0332,Asha Yadav,Yadav Medical Store,West Bengal,Bardhaman,semi_urban,Bengali,94XXXXXX62,-850,True,False,treatment
+P0333,Suresh Thakur,Thakur Telecom,Rajasthan,Alwar,urban,Hindi,91XXXXXX84,-706,True,False,treatment
+P0334,Sanjay Sahu,Sahu Medical Store,Uttar Pradesh,Varanasi,rural,Hindi,98XXXXXX22,-229,True,False,control
+P0335,Neha Verma,Verma Telecom,Jharkhand,Hazaribagh,urban,Hindi,95XXXXXX62,-178,True,False,control
+P0336,Anita Kumar,Kumar Kirana Store,Uttar Pradesh,Varanasi,rural,Hindi,93XXXXXX30,-387,True,False,treatment
+P0337,Nitin Gupta,Gupta Medical Store,Rajasthan,Jaipur,urban,Hindi,93XXXXXX89,-323,True,False,control
+P0338,Asha Chauhan,Chauhan Digital Seva Kendra,Jharkhand,Ranchi,rural,Hindi,94XXXXXX48,-660,True,False,control
+P0339,Mohan Verma,Verma Digital Seva Kendra,Uttar Pradesh,Lucknow,semi_urban,Hindi,96XXXXXX36,-238,True,False,treatment
+P0340,Pooja Chauhan,Chauhan Kirana Store,Bihar,Patna,rural,Hindi,94XXXXXX43,-416,True,False,treatment
+P0341,Ajay Jadhav,Jadhav Kirana Store,Bihar,Muzaffarpur,rural,Hindi,96XXXXXX14,-480,False,False,treatment
+P0342,Priya Verma,Verma Telecom,Bihar,Darbhanga,rural,Hindi,92XXXXXX21,-307,True,False,treatment
+P0343,Anita Verma,Verma Photocopy Centre,Rajasthan,Alwar,semi_urban,Hindi,91XXXXXX35,-142,True,False,treatment
+P0344,Ajay Verma,Verma Medical Store,Rajasthan,Bikaner,semi_urban,Hindi,98XXXXXX45,-670,False,False,control
+P0345,Lakshmi Singh,Singh Medical Store,Uttar Pradesh,Gorakhpur,rural,Hindi,95XXXXXX18,-292,True,False,treatment
+P0346,Neha Yadav,Yadav General Store,Jharkhand,Dhanbad,urban,Hindi,93XXXXXX63,-350,True,False,treatment
+P0347,Rekha Chauhan,Chauhan Cyber Cafe,Bihar,Gaya,urban,Hindi,92XXXXXX89,-770,True,False,treatment
+P0348,Pooja Roy,Roy Mobile Point,Maharashtra,Latur,urban,Marathi,91XXXXXX32,-260,True,False,treatment
+P0349,Ramesh Yadav,Yadav Photocopy Centre,Rajasthan,Alwar,rural,Hindi,93XXXXXX14,-745,True,False,treatment
+P0350,Arjun Patel,Patel Mobile Point,Jharkhand,Ranchi,semi_urban,Hindi,96XXXXXX53,-406,True,False,treatment
+P0351,Amit Singh,Singh Medical Store,Jharkhand,Dhanbad,rural,Hindi,96XXXXXX69,-272,True,False,treatment
+P0352,Arjun Kumar,Kumar Mobile Point,Uttar Pradesh,Lucknow,rural,Hindi,91XXXXXX28,141,True,False,control
+P0353,Meena Pawar,Pawar Kirana Store,Bihar,Muzaffarpur,rural,Hindi,97XXXXXX46,-149,True,False,treatment
+P0354,Kavita Sharma,Sharma Kirana Store,Rajasthan,Jaipur,semi_urban,Hindi,93XXXXXX83,-656,True,False,treatment
+P0355,Seema Mishra,Mishra Telecom,Madhya Pradesh,Satna,rural,Hindi,94XXXXXX61,-249,True,False,treatment
+P0356,Sunita Pawar,Pawar Digital Seva Kendra,Madhya Pradesh,Satna,rural,Hindi,93XXXXXX88,-769,True,False,treatment
+P0357,Meena Patel,Patel Mobile Point,Uttar Pradesh,Gorakhpur,urban,Hindi,98XXXXXX83,-426,True,False,treatment
+P0358,Arjun Das,Das Mobile Point,Bihar,Darbhanga,semi_urban,Hindi,94XXXXXX37,-812,True,False,treatment
+P0359,Ramesh Pawar,Pawar Telecom,Madhya Pradesh,Panna,rural,Hindi,96XXXXXX69,-645,True,False,treatment
+P0360,Anita Ansari,Ansari Photocopy Centre,Bihar,Muzaffarpur,semi_urban,Hindi,95XXXXXX67,-180,True,False,treatment
+P0361,Joseph Roy,Roy Digital Seva Kendra,Uttar Pradesh,Lucknow,rural,Hindi,97XXXXXX87,-633,True,False,treatment
+P0362,Suresh Thakur,Thakur Photocopy Centre,West Bengal,Siliguri,semi_urban,Bengali,91XXXXXX45,-133,True,False,treatment
+P0363,Imran Sahu,Sahu Medical Store,Bihar,Patna,rural,Hindi,92XXXXXX55,-715,False,False,treatment
+P0364,Sunita Jadhav,Jadhav Cyber Cafe,Maharashtra,Nashik,semi_urban,Marathi,91XXXXXX20,-523,True,False,control
+P0365,Amit Devi,Devi Telecom,Madhya Pradesh,Rewa,semi_urban,Hindi,92XXXXXX89,-716,False,False,treatment
+P0366,Priya Devi,Devi Telecom,Uttar Pradesh,Varanasi,semi_urban,Hindi,97XXXXXX17,-813,True,False,control
+P0367,Arjun Ansari,Ansari General Store,Madhya Pradesh,Rewa,semi_urban,Hindi,93XXXXXX79,-136,True,False,treatment
+P0368,Anita Ansari,Ansari Digital Seva Kendra,West Bengal,Siliguri,urban,Bengali,93XXXXXX49,-74,True,False,treatment
+P0369,Meena Thakur,Thakur General Store,Maharashtra,Latur,urban,Marathi,91XXXXXX36,-811,True,False,treatment
+P0370,Arjun Gupta,Gupta Kirana Store,Uttar Pradesh,Gorakhpur,rural,Hindi,93XXXXXX21,-532,True,False,control
+P0371,Imran Khan,Khan Telecom,Rajasthan,Alwar,rural,Hindi,98XXXXXX33,-88,True,False,treatment
+P0372,Sunita Gupta,Gupta Telecom,Rajasthan,Jaipur,rural,Hindi,94XXXXXX88,-165,True,False,treatment
+P0373,Neha Mishra,Mishra General Store,Rajasthan,Jaipur,urban,Hindi,94XXXXXX67,-320,True,False,treatment
+P0374,Asha Das,Das Mobile Point,West Bengal,Siliguri,urban,Bengali,96XXXXXX42,-254,True,False,treatment
+P0375,Joseph Chauhan,Chauhan Digital Seva Kendra,Madhya Pradesh,Rewa,rural,Hindi,92XXXXXX22,-390,True,False,treatment
+P0376,Rahul Khan,Khan Kirana Store,Madhya Pradesh,Bhopal,urban,Hindi,92XXXXXX39,-185,True,False,treatment
+P0377,Anita Ansari,Ansari Cyber Cafe,West Bengal,Malda,rural,Bengali,92XXXXXX57,-571,True,False,treatment
+P0378,Rekha Ansari,Ansari Digital Seva Kendra,Bihar,Gaya,semi_urban,Hindi,97XXXXXX41,-598,False,False,treatment
+P0379,Sunita Devi,Devi General Store,Uttar Pradesh,Gorakhpur,semi_urban,Hindi,98XXXXXX65,-883,True,False,treatment
+P0380,Rekha Verma,Verma Kirana Store,Uttar Pradesh,Bareilly,urban,Hindi,94XXXXXX32,-356,True,False,treatment
+P0381,Amit Yadav,Yadav Medical Store,West Bengal,Bardhaman,rural,Bengali,93XXXXXX65,-485,True,False,treatment
+P0382,Farah Gupta,Gupta General Store,West Bengal,Siliguri,rural,Bengali,96XXXXXX75,-359,True,False,control
+P0383,Savita Chauhan,Chauhan Photocopy Centre,Jharkhand,Hazaribagh,semi_urban,Hindi,97XXXXXX45,-443,False,False,treatment
+P0384,Nitin Ansari,Ansari Medical Store,Madhya Pradesh,Rewa,rural,Hindi,93XXXXXX54,-712,True,False,treatment
+P0385,Ajay Patel,Patel Photocopy Centre,Jharkhand,Ranchi,rural,Hindi,94XXXXXX14,-826,True,False,treatment
+P0386,Seema Jadhav,Jadhav Telecom,West Bengal,Siliguri,semi_urban,Bengali,94XXXXXX30,-683,True,False,treatment
+P0387,Gurpreet Roy,Roy Digital Seva Kendra,Jharkhand,Hazaribagh,urban,Hindi,97XXXXXX86,-536,True,False,treatment
+P0388,Farah Sahu,Sahu Medical Store,Madhya Pradesh,Rewa,urban,Hindi,98XXXXXX19,-617,True,False,treatment
+P0389,Rekha Chauhan,Chauhan Digital Seva Kendra,West Bengal,Siliguri,urban,Bengali,96XXXXXX19,-484,True,False,treatment
+P0390,Neha Chauhan,Chauhan Medical Store,West Bengal,Malda,urban,Bengali,91XXXXXX60,-430,True,False,control
+P0391,Gurpreet Prasad,Prasad Photocopy Centre,Maharashtra,Nagpur,semi_urban,Marathi,98XXXXXX78,-81,True,False,treatment
+P0392,Mohan Prasad,Prasad Digital Seva Kendra,Madhya Pradesh,Satna,urban,Hindi,93XXXXXX61,-291,True,False,control
+P0393,Arjun Pawar,Pawar General Store,West Bengal,Malda,semi_urban,Bengali,94XXXXXX32,-292,True,False,control
+P0394,Meena Sharma,Sharma Photocopy Centre,Bihar,Darbhanga,semi_urban,Hindi,97XXXXXX53,-425,True,False,control
+P0395,Mohan Sahu,Sahu Photocopy Centre,Madhya Pradesh,Bhopal,rural,Hindi,91XXXXXX53,-776,True,False,treatment
+P0396,Arjun Yadav,Yadav General Store,Rajasthan,Jaipur,rural,Hindi,98XXXXXX25,-758,True,False,treatment
+P0397,Farah Yadav,Yadav Mobile Point,Jharkhand,Hazaribagh,urban,Hindi,93XXXXXX88,-420,True,False,treatment
+P0398,Manoj Verma,Verma Photocopy Centre,West Bengal,Siliguri,rural,Bengali,93XXXXXX30,-740,True,False,treatment
+P0399,Neha Patel,Patel Digital Seva Kendra,Rajasthan,Jaipur,urban,Hindi,98XXXXXX28,-839,True,False,treatment
+P0400,Priya Sahu,Sahu Photocopy Centre,Rajasthan,Jaipur,semi_urban,Hindi,97XXXXXX96,-585,True,False,treatment
+P0401,Ajay Chauhan,Chauhan Medical Store,West Bengal,Malda,rural,Bengali,94XXXXXX17,-329,True,False,treatment
+P0402,Suresh Mandal,Mandal General Store,Bihar,Patna,urban,Hindi,94XXXXXX22,-90,True,False,control
+P0403,Rekha Mandal,Mandal Telecom,Rajasthan,Alwar,rural,Hindi,94XXXXXX92,-535,False,False,treatment
+P0404,Ajay Pawar,Pawar Medical Store,Bihar,Muzaffarpur,semi_urban,Hindi,97XXXXXX75,-812,True,True,treatment
+P0405,Neha Singh,Singh General Store,West Bengal,Siliguri,rural,Bengali,91XXXXXX75,-577,True,False,treatment
+P0406,Geeta Roy,Roy Photocopy Centre,Uttar Pradesh,Varanasi,urban,Hindi,98XXXXXX84,-889,True,False,control
+P0407,Kavita Devi,Devi Cyber Cafe,Jharkhand,Hazaribagh,semi_urban,Hindi,92XXXXXX72,-430,True,False,treatment
+P0408,Manoj Das,Das Cyber Cafe,Madhya Pradesh,Rewa,urban,Hindi,91XXXXXX78,-878,True,False,control
+P0409,Savita Khan,Khan Medical Store,Madhya Pradesh,Satna,rural,Hindi,98XXXXXX43,-444,False,False,treatment
+P0410,Kavita Pawar,Pawar Telecom,Maharashtra,Nagpur,urban,Marathi,94XXXXXX89,-727,True,False,treatment
+P0411,Imran Singh,Singh Digital Seva Kendra,Bihar,Muzaffarpur,semi_urban,Hindi,98XXXXXX45,-525,True,False,treatment
+P0412,Farah Prasad,Prasad Photocopy Centre,Uttar Pradesh,Varanasi,semi_urban,Hindi,97XXXXXX86,-256,True,False,control
+P0413,Rahul Kumar,Kumar Digital Seva Kendra,Bihar,Gaya,urban,Hindi,91XXXXXX33,-525,True,False,treatment
+P0414,Nitin Gupta,Gupta Mobile Point,West Bengal,Siliguri,semi_urban,Bengali,96XXXXXX36,-360,True,False,treatment
+P0415,Arjun Das,Das Kirana Store,Bihar,Patna,semi_urban,Hindi,93XXXXXX19,150,True,False,control
+P0416,Arjun Pawar,Pawar Telecom,West Bengal,Bardhaman,semi_urban,Bengali,92XXXXXX40,-376,True,False,treatment
+P0417,Mohan Singh,Singh Medical Store,Madhya Pradesh,Rewa,urban,Hindi,96XXXXXX31,-651,True,False,treatment
+P0418,Anita Patel,Patel Telecom,Uttar Pradesh,Lucknow,rural,Hindi,93XXXXXX68,-259,True,False,treatment
+P0419,Suresh Chauhan,Chauhan Kirana Store,Uttar Pradesh,Bareilly,semi_urban,Hindi,97XXXXXX10,-725,True,False,treatment
+P0420,Vikas Thakur,Thakur General Store,West Bengal,Bardhaman,rural,Bengali,97XXXXXX68,-611,True,False,treatment
+P0421,Anita Prasad,Prasad Mobile Point,Rajasthan,Bikaner,semi_urban,Hindi,96XXXXXX11,-415,True,False,treatment
+P0422,Sanjay Kumar,Kumar General Store,West Bengal,Bardhaman,urban,Bengali,91XXXXXX24,-855,True,False,treatment
+P0423,Savita Das,Das Mobile Point,Madhya Pradesh,Rewa,rural,Hindi,94XXXXXX77,-749,True,False,treatment
+P0424,Ajay Sharma,Sharma Medical Store,Uttar Pradesh,Varanasi,semi_urban,Hindi,93XXXXXX16,-282,True,False,treatment
+P0425,Savita Prasad,Prasad Telecom,Bihar,Gaya,rural,Hindi,92XXXXXX63,-470,True,False,treatment
+P0426,Mohan Sahu,Sahu Cyber Cafe,Rajasthan,Jaipur,urban,Hindi,96XXXXXX62,-195,True,False,treatment
+P0427,Asha Ansari,Ansari Digital Seva Kendra,Jharkhand,Dhanbad,semi_urban,Hindi,95XXXXXX58,-154,False,False,treatment
+P0428,Amit Devi,Devi General Store,Rajasthan,Alwar,semi_urban,Hindi,96XXXXXX91,-80,True,False,control
+P0429,Suresh Mandal,Mandal Kirana Store,Rajasthan,Jaipur,semi_urban,Hindi,98XXXXXX52,-658,False,False,treatment
+P0430,Nitin Roy,Roy Kirana Store,Maharashtra,Nashik,semi_urban,Marathi,92XXXXXX91,-622,True,False,treatment
+P0431,Gurpreet Sahu,Sahu Telecom,Bihar,Darbhanga,semi_urban,Hindi,92XXXXXX77,-146,True,False,treatment
+P0432,Amit Das,Das Kirana Store,Maharashtra,Latur,rural,Marathi,94XXXXXX86,-751,True,False,control
+P0433,Kavita Roy,Roy Digital Seva Kendra,Uttar Pradesh,Varanasi,semi_urban,Hindi,91XXXXXX95,-232,True,False,treatment
+P0434,Rahul Pawar,Pawar Kirana Store,West Bengal,Bardhaman,semi_urban,Bengali,98XXXXXX25,-782,True,False,control
+P0435,Deepak Roy,Roy Cyber Cafe,Jharkhand,Dhanbad,urban,Hindi,98XXXXXX86,-128,True,False,treatment
+P0436,Suresh Roy,Roy Photocopy Centre,Maharashtra,Latur,rural,Marathi,91XXXXXX86,-104,True,False,treatment
+P0437,Farah Sharma,Sharma General Store,Uttar Pradesh,Gorakhpur,semi_urban,Hindi,94XXXXXX86,-846,True,False,treatment
+P0438,Imran Prasad,Prasad Kirana Store,Uttar Pradesh,Bareilly,semi_urban,Hindi,94XXXXXX50,-577,True,False,treatment
+P0439,Nitin Khan,Khan Telecom,Madhya Pradesh,Bhopal,semi_urban,Hindi,94XXXXXX24,-778,True,False,control
+P0440,Suresh Pawar,Pawar Cyber Cafe,Bihar,Patna,rural,Hindi,94XXXXXX25,-626,True,False,treatment
+P0441,Deepak Jadhav,Jadhav Medical Store,Jharkhand,Dhanbad,semi_urban,Hindi,92XXXXXX81,-719,True,False,treatment
+P0442,Asha Devi,Devi Kirana Store,Maharashtra,Nagpur,rural,Marathi,94XXXXXX50,-436,True,False,treatment
+P0443,Rakesh Pawar,Pawar Photocopy Centre,Madhya Pradesh,Bhopal,rural,Hindi,91XXXXXX56,-573,True,False,treatment
+P0444,Rahul Yadav,Yadav Digital Seva Kendra,Uttar Pradesh,Bareilly,urban,Hindi,93XXXXXX81,-432,True,True,control
+P0445,Ajay Thakur,Thakur General Store,Bihar,Patna,rural,Hindi,95XXXXXX17,-137,True,False,treatment
+P0446,Gurpreet Ansari,Ansari Kirana Store,Bihar,Gaya,semi_urban,Hindi,96XXXXXX72,-652,True,False,control
+P0447,Ramesh Mishra,Mishra Telecom,West Bengal,Malda,urban,Bengali,95XXXXXX61,-115,True,False,control
+P0448,Joseph Chauhan,Chauhan Photocopy Centre,Maharashtra,Latur,semi_urban,Marathi,93XXXXXX43,-749,True,False,treatment
+P0449,Meena Kumar,Kumar Mobile Point,Bihar,Darbhanga,semi_urban,Hindi,95XXXXXX58,-434,False,False,treatment
+P0450,Neha Kumar,Kumar Photocopy Centre,Bihar,Patna,urban,Hindi,95XXXXXX63,-560,True,False,treatment
+P0451,Geeta Chauhan,Chauhan Photocopy Centre,West Bengal,Siliguri,semi_urban,Bengali,96XXXXXX25,-624,True,False,treatment
+P0452,Sunita Das,Das Kirana Store,Jharkhand,Hazaribagh,semi_urban,Hindi,93XXXXXX37,-328,True,False,control
+P0453,Meena Gupta,Gupta Telecom,West Bengal,Malda,urban,Bengali,96XXXXXX41,-703,True,False,control
+P0454,Rekha Mandal,Mandal Photocopy Centre,West Bengal,Bardhaman,semi_urban,Bengali,92XXXXXX89,-383,True,False,treatment
+P0455,Rahul Ansari,Ansari Cyber Cafe,Jharkhand,Ranchi,semi_urban,Hindi,91XXXXXX30,-202,True,False,treatment
+P0456,Rekha Sharma,Sharma Photocopy Centre,Bihar,Gaya,semi_urban,Hindi,91XXXXXX25,-87,True,False,treatment
+P0457,Nitin Gupta,Gupta Medical Store,Madhya Pradesh,Rewa,semi_urban,Hindi,97XXXXXX69,-673,True,False,control
+P0458,Rekha Jadhav,Jadhav General Store,Uttar Pradesh,Lucknow,semi_urban,Hindi,98XXXXXX57,-637,False,False,control
+P0459,Farah Khan,Khan Telecom,Madhya Pradesh,Panna,semi_urban,Hindi,94XXXXXX42,-696,True,False,control
+P0460,Suresh Chauhan,Chauhan Telecom,Bihar,Patna,semi_urban,Hindi,96XXXXXX81,-734,True,False,treatment
+P0461,Nitin Ansari,Ansari Photocopy Centre,Jharkhand,Dhanbad,semi_urban,Hindi,94XXXXXX84,-485,True,True,treatment
+P0462,Gurpreet Chauhan,Chauhan Mobile Point,Madhya Pradesh,Rewa,urban,Hindi,97XXXXXX58,-317,True,False,treatment
+P0463,Rekha Sahu,Sahu Cyber Cafe,Uttar Pradesh,Varanasi,semi_urban,Hindi,98XXXXXX54,-271,True,False,treatment
+P0464,Kavita Mandal,Mandal Mobile Point,Rajasthan,Jaipur,rural,Hindi,96XXXXXX39,-546,True,False,treatment
+P0465,Ramesh Chauhan,Chauhan Digital Seva Kendra,Maharashtra,Nashik,urban,Marathi,92XXXXXX15,-291,True,False,treatment
+P0466,Gurpreet Jadhav,Jadhav Telecom,West Bengal,Malda,semi_urban,Bengali,93XXXXXX64,-261,True,False,control
+P0467,Ramesh Das,Das General Store,Jharkhand,Dhanbad,urban,Hindi,92XXXXXX23,-422,True,False,treatment
+P0468,Sunita Jadhav,Jadhav Telecom,Madhya Pradesh,Rewa,urban,Hindi,97XXXXXX51,-344,True,False,treatment
+P0469,Rahul Jadhav,Jadhav Medical Store,Jharkhand,Ranchi,semi_urban,Hindi,95XXXXXX81,-528,False,False,treatment
+P0470,Imran Thakur,Thakur Kirana Store,Bihar,Patna,semi_urban,Hindi,94XXXXXX70,-181,True,False,treatment
+P0471,Vikas Sharma,Sharma Medical Store,West Bengal,Malda,rural,Bengali,93XXXXXX47,-499,True,False,treatment
+P0472,Rakesh Thakur,Thakur General Store,Rajasthan,Bikaner,semi_urban,Hindi,91XXXXXX80,-886,True,False,treatment
+P0473,Ramesh Mishra,Mishra Photocopy Centre,Rajasthan,Bikaner,urban,Hindi,94XXXXXX12,-618,True,False,treatment
+P0474,Anita Mishra,Mishra Digital Seva Kendra,Madhya Pradesh,Satna,semi_urban,Hindi,92XXXXXX93,-846,False,False,treatment
+P0475,Mohan Prasad,Prasad Kirana Store,Madhya Pradesh,Satna,semi_urban,Hindi,97XXXXXX54,-221,True,False,treatment
+P0476,Anita Thakur,Thakur Telecom,Bihar,Muzaffarpur,semi_urban,Hindi,95XXXXXX71,-78,True,False,treatment
+P0477,Lakshmi Sahu,Sahu Kirana Store,Uttar Pradesh,Lucknow,semi_urban,Hindi,97XXXXXX21,-602,True,False,control
+P0478,Suresh Prasad,Prasad Kirana Store,Madhya Pradesh,Satna,semi_urban,Hindi,92XXXXXX57,-756,True,False,treatment
+P0479,Savita Pawar,Pawar Mobile Point,Bihar,Gaya,semi_urban,Hindi,91XXXXXX34,-597,False,False,treatment
+P0480,Ramesh Ansari,Ansari Photocopy Centre,Uttar Pradesh,Gorakhpur,rural,Hindi,96XXXXXX52,-94,True,False,treatment
+P0481,Joseph Yadav,Yadav Digital Seva Kendra,Uttar Pradesh,Bareilly,rural,Hindi,92XXXXXX55,-549,True,False,treatment
+P0482,Lakshmi Das,Das Photocopy Centre,Bihar,Gaya,rural,Hindi,93XXXXXX41,-702,True,False,treatment
+P0483,Nitin Devi,Devi Photocopy Centre,Uttar Pradesh,Varanasi,semi_urban,Hindi,97XXXXXX20,-234,True,False,treatment
+P0484,Gurpreet Sahu,Sahu Mobile Point,Jharkhand,Ranchi,urban,Hindi,96XXXXXX82,-425,True,True,control
+P0485,Mohan Prasad,Prasad Photocopy Centre,Jharkhand,Hazaribagh,semi_urban,Hindi,95XXXXXX96,-242,True,False,treatment
+P0486,Priya Pawar,Pawar Kirana Store,West Bengal,Malda,semi_urban,Bengali,96XXXXXX17,-876,True,False,control
+P0487,Asha Singh,Singh General Store,Rajasthan,Jaipur,semi_urban,Hindi,93XXXXXX43,-443,True,False,treatment
+P0488,Rekha Yadav,Yadav Photocopy Centre,West Bengal,Bardhaman,semi_urban,Bengali,97XXXXXX54,-748,True,False,treatment
+P0489,Asha Sharma,Sharma Cyber Cafe,Maharashtra,Latur,urban,Marathi,98XXXXXX12,-242,True,False,treatment
+P0490,Meena Roy,Roy Telecom,Madhya Pradesh,Panna,urban,Hindi,91XXXXXX97,-719,True,False,treatment
+P0491,Amit Patel,Patel Kirana Store,Maharashtra,Nashik,semi_urban,Marathi,96XXXXXX25,-326,True,False,control
+P0492,Geeta Patel,Patel General Store,Jharkhand,Hazaribagh,rural,Hindi,93XXXXXX72,-377,True,False,treatment
+P0493,Nitin Singh,Singh Telecom,Jharkhand,Dhanbad,urban,Hindi,95XXXXXX10,-664,True,False,control
+P0494,Sanjay Yadav,Yadav Kirana Store,Bihar,Gaya,semi_urban,Hindi,95XXXXXX53,-736,True,False,treatment
+P0495,Gurpreet Khan,Khan Telecom,Jharkhand,Dhanbad,semi_urban,Hindi,91XXXXXX50,-452,True,False,treatment
+P0496,Manoj Gupta,Gupta Cyber Cafe,Jharkhand,Hazaribagh,rural,Hindi,97XXXXXX95,-782,True,False,treatment
+P0497,Anita Chauhan,Chauhan Cyber Cafe,Rajasthan,Bikaner,urban,Hindi,93XXXXXX95,-636,True,False,treatment
+P0498,Rakesh Khan,Khan Medical Store,Maharashtra,Latur,rural,Marathi,93XXXXXX90,-295,True,False,treatment
+P0499,Ramesh Ansari,Ansari Photocopy Centre,Bihar,Muzaffarpur,semi_urban,Hindi,96XXXXXX64,-153,True,False,treatment
+P0500,Asha Pawar,Pawar Mobile Point,Jharkhand,Dhanbad,rural,Hindi,92XXXXXX57,-79,True,False,treatment
+P0501,Suresh Patel,Patel Mobile Point,Maharashtra,Nashik,semi_urban,Marathi,93XXXXXX36,-712,True,False,control
+P0502,Manoj Pawar,Pawar Telecom,Maharashtra,Nagpur,urban,Marathi,96XXXXXX87,-64,True,False,treatment
+P0503,Sunita Das,Das Kirana Store,Maharashtra,Nashik,urban,Marathi,93XXXXXX43,-500,True,False,treatment
+P0504,Kavita Khan,Khan Cyber Cafe,Maharashtra,Nagpur,semi_urban,Marathi,98XXXXXX78,-202,True,False,treatment
+P0505,Vikas Jadhav,Jadhav Photocopy Centre,Madhya Pradesh,Panna,urban,Hindi,94XXXXXX65,-65,True,False,control
+P0506,Arjun Prasad,Prasad Telecom,West Bengal,Bardhaman,semi_urban,Bengali,98XXXXXX25,-272,True,False,treatment
+P0507,Rekha Das,Das Mobile Point,Maharashtra,Latur,semi_urban,Marathi,98XXXXXX27,-523,True,False,treatment
+P0508,Sanjay Chauhan,Chauhan Digital Seva Kendra,Madhya Pradesh,Panna,semi_urban,Hindi,92XXXXXX59,-573,True,False,control
+P0509,Ramesh Kumar,Kumar Cyber Cafe,Madhya Pradesh,Rewa,rural,Hindi,91XXXXXX63,-168,True,False,treatment
+P0510,Neha Mishra,Mishra Medical Store,Uttar Pradesh,Lucknow,rural,Hindi,96XXXXXX87,-168,True,False,treatment
+P0511,Deepak Kumar,Kumar Kirana Store,West Bengal,Bardhaman,semi_urban,Bengali,96XXXXXX80,-235,True,False,treatment
+P0512,Nitin Singh,Singh Medical Store,Maharashtra,Nashik,urban,Marathi,91XXXXXX13,-517,True,False,treatment
+P0513,Pooja Sharma,Sharma Kirana Store,Rajasthan,Bikaner,rural,Hindi,92XXXXXX69,-318,True,False,treatment
+P0514,Arjun Mandal,Mandal Digital Seva Kendra,Uttar Pradesh,Bareilly,semi_urban,Hindi,95XXXXXX18,-770,False,False,treatment
+P0515,Rahul Mishra,Mishra Mobile Point,Bihar,Patna,urban,Hindi,95XXXXXX47,-773,True,False,treatment
+P0516,Suresh Kumar,Kumar General Store,Madhya Pradesh,Bhopal,semi_urban,Hindi,98XXXXXX60,-841,True,False,treatment
+P0517,Suresh Patel,Patel Kirana Store,Bihar,Muzaffarpur,rural,Hindi,96XXXXXX97,-646,True,False,treatment
+P0518,Arjun Prasad,Prasad Mobile Point,Rajasthan,Alwar,semi_urban,Hindi,95XXXXXX98,-385,False,False,treatment
+P0519,Pooja Yadav,Yadav Mobile Point,Maharashtra,Latur,rural,Marathi,97XXXXXX73,-216,True,False,treatment
+P0520,Manoj Patel,Patel Digital Seva Kendra,Uttar Pradesh,Lucknow,semi_urban,Hindi,91XXXXXX96,-890,False,False,treatment
+P0521,Pooja Das,Das Medical Store,West Bengal,Siliguri,semi_urban,Bengali,98XXXXXX92,-664,True,False,control
+P0522,Joseph Devi,Devi Photocopy Centre,Bihar,Muzaffarpur,semi_urban,Hindi,95XXXXXX91,-130,True,False,treatment
+P0523,Ajay Singh,Singh Kirana Store,Maharashtra,Nashik,rural,Marathi,91XXXXXX64,-631,True,False,treatment
+P0524,Lakshmi Verma,Verma Cyber Cafe,Maharashtra,Nashik,semi_urban,Marathi,92XXXXXX92,-840,True,False,treatment
+P0525,Vikas Ansari,Ansari Kirana Store,Maharashtra,Nashik,semi_urban,Marathi,96XXXXXX34,-182,True,False,treatment
+P0526,Lakshmi Kumar,Kumar Kirana Store,Jharkhand,Hazaribagh,semi_urban,Hindi,94XXXXXX62,-826,False,False,treatment
+P0527,Pooja Khan,Khan General Store,Rajasthan,Jaipur,rural,Hindi,97XXXXXX68,-796,True,False,treatment
+P0528,Meena Sahu,Sahu Kirana Store,Maharashtra,Latur,urban,Marathi,96XXXXXX92,-540,True,False,treatment
+P0529,Neha Thakur,Thakur Cyber Cafe,Maharashtra,Nashik,rural,Marathi,98XXXXXX98,-634,True,False,treatment
+P0530,Seema Das,Das General Store,Uttar Pradesh,Varanasi,rural,Hindi,94XXXXXX87,-690,False,False,treatment
+P0531,Rahul Sharma,Sharma Photocopy Centre,Madhya Pradesh,Rewa,rural,Hindi,95XXXXXX77,-264,True,False,treatment
+P0532,Geeta Gupta,Gupta Mobile Point,Uttar Pradesh,Gorakhpur,rural,Hindi,97XXXXXX60,-248,True,False,treatment
+P0533,Anita Pawar,Pawar Digital Seva Kendra,Uttar Pradesh,Bareilly,semi_urban,Hindi,95XXXXXX30,-708,True,False,control
+P0534,Geeta Mishra,Mishra Mobile Point,Maharashtra,Nashik,urban,Marathi,91XXXXXX36,-307,True,False,control
+P0535,Sunita Sahu,Sahu Cyber Cafe,Jharkhand,Ranchi,semi_urban,Hindi,92XXXXXX89,-532,True,False,treatment
+P0536,Vikas Roy,Roy Kirana Store,Rajasthan,Bikaner,rural,Hindi,93XXXXXX54,-267,True,True,treatment
+P0537,Nitin Gupta,Gupta Cyber Cafe,Bihar,Darbhanga,rural,Hindi,97XXXXXX55,-230,True,False,treatment
+P0538,Vikas Das,Das Mobile Point,West Bengal,Bardhaman,rural,Bengali,93XXXXXX45,-830,True,False,treatment
+P0539,Mohan Roy,Roy Kirana Store,Rajasthan,Alwar,urban,Hindi,94XXXXXX57,-690,True,False,control
+P0540,Rekha Singh,Singh Cyber Cafe,Bihar,Patna,semi_urban,Hindi,97XXXXXX71,-237,True,False,treatment
+P0541,Sunita Mandal,Mandal Photocopy Centre,Bihar,Patna,urban,Hindi,92XXXXXX53,-790,True,False,treatment
+P0542,Arjun Das,Das Kirana Store,Jharkhand,Ranchi,semi_urban,Hindi,98XXXXXX85,-485,False,False,treatment
+P0543,Lakshmi Jadhav,Jadhav Telecom,Jharkhand,Hazaribagh,semi_urban,Hindi,92XXXXXX67,-615,True,False,treatment
+P0544,Seema Thakur,Thakur Kirana Store,Rajasthan,Jaipur,urban,Hindi,92XXXXXX20,-392,True,False,treatment
+P0545,Anita Devi,Devi Cyber Cafe,Rajasthan,Alwar,urban,Hindi,98XXXXXX25,-424,True,False,treatment
+P0546,Ajay Thakur,Thakur Cyber Cafe,Rajasthan,Alwar,rural,Hindi,91XXXXXX74,-741,True,False,treatment
+P0547,Amit Roy,Roy General Store,Jharkhand,Dhanbad,rural,Hindi,92XXXXXX55,-810,True,False,control
+P0548,Priya Mandal,Mandal Photocopy Centre,Jharkhand,Dhanbad,semi_urban,Hindi,96XXXXXX91,-212,True,False,control
+P0549,Sanjay Prasad,Prasad Mobile Point,Madhya Pradesh,Panna,semi_urban,Hindi,95XXXXXX55,-92,False,False,control
+P0550,Kavita Singh,Singh Cyber Cafe,Jharkhand,Ranchi,rural,Hindi,91XXXXXX73,-208,True,False,treatment
+P0551,Priya Sahu,Sahu Medical Store,Madhya Pradesh,Satna,semi_urban,Hindi,93XXXXXX38,-890,True,False,treatment
+P0552,Pooja Devi,Devi Digital Seva Kendra,Bihar,Patna,semi_urban,Hindi,97XXXXXX82,-305,False,False,treatment
+P0553,Joseph Verma,Verma Digital Seva Kendra,Bihar,Patna,rural,Hindi,98XXXXXX12,-302,True,False,treatment
+P0554,Mohan Jadhav,Jadhav Cyber Cafe,Rajasthan,Alwar,rural,Hindi,98XXXXXX79,-487,True,False,treatment
+P0555,Ramesh Gupta,Gupta Medical Store,West Bengal,Malda,rural,Bengali,92XXXXXX77,-710,True,False,treatment
+P0556,Mohan Sharma,Sharma Telecom,West Bengal,Bardhaman,rural,Bengali,92XXXXXX32,-181,True,False,treatment
+P0557,Meena Patel,Patel Medical Store,Maharashtra,Nagpur,urban,Marathi,92XXXXXX12,-158,True,False,treatment
+P0558,Priya Verma,Verma Photocopy Centre,West Bengal,Bardhaman,rural,Bengali,92XXXXXX37,-640,True,False,treatment
+P0559,Rekha Gupta,Gupta Telecom,Jharkhand,Ranchi,rural,Hindi,92XXXXXX82,-476,True,False,treatment
+P0560,Suresh Chauhan,Chauhan Digital Seva Kendra,Maharashtra,Nagpur,rural,Marathi,95XXXXXX54,-644,True,False,control
+P0561,Amit Chauhan,Chauhan Medical Store,Uttar Pradesh,Gorakhpur,semi_urban,Hindi,93XXXXXX25,-744,True,False,treatment
+P0562,Savita Chauhan,Chauhan Telecom,Maharashtra,Nashik,rural,Marathi,93XXXXXX13,-537,True,False,treatment
+P0563,Geeta Prasad,Prasad General Store,Maharashtra,Latur,semi_urban,Marathi,92XXXXXX22,-856,True,False,treatment
+P0564,Mohan Chauhan,Chauhan Telecom,Madhya Pradesh,Rewa,rural,Hindi,97XXXXXX79,-454,False,False,treatment
+P0565,Arjun Sharma,Sharma Kirana Store,Uttar Pradesh,Lucknow,rural,Hindi,95XXXXXX32,-535,True,False,treatment
+P0566,Lakshmi Patel,Patel Kirana Store,Maharashtra,Nashik,urban,Marathi,92XXXXXX19,168,True,False,treatment
+P0567,Anita Devi,Devi Photocopy Centre,Jharkhand,Ranchi,rural,Hindi,91XXXXXX13,-403,True,False,treatment
+P0568,Gurpreet Devi,Devi Telecom,Bihar,Darbhanga,semi_urban,Hindi,91XXXXXX72,-887,True,False,treatment
+P0569,Farah Devi,Devi Mobile Point,Rajasthan,Alwar,semi_urban,Hindi,94XXXXXX56,-337,True,False,treatment
+P0570,Savita Jadhav,Jadhav Kirana Store,Bihar,Muzaffarpur,semi_urban,Hindi,96XXXXXX38,-448,True,False,treatment
+P0571,Geeta Ansari,Ansari Medical Store,Maharashtra,Latur,urban,Marathi,92XXXXXX97,-244,True,False,treatment
+P0572,Suresh Khan,Khan Digital Seva Kendra,Jharkhand,Ranchi,rural,Hindi,93XXXXXX50,-68,True,False,treatment
+P0573,Anita Mandal,Mandal Telecom,Madhya Pradesh,Bhopal,urban,Hindi,94XXXXXX49,-655,True,False,treatment
+P0574,Kavita Chauhan,Chauhan Telecom,Jharkhand,Hazaribagh,urban,Hindi,98XXXXXX74,-303,False,False,treatment
+P0575,Kavita Das,Das General Store,Rajasthan,Alwar,semi_urban,Hindi,95XXXXXX87,-796,True,False,treatment
+P0576,Rakesh Devi,Devi Digital Seva Kendra,Bihar,Patna,rural,Hindi,96XXXXXX83,-622,True,False,treatment
+P0577,Sanjay Roy,Roy General Store,Jharkhand,Ranchi,semi_urban,Hindi,98XXXXXX59,-256,True,False,treatment
+P0578,Gurpreet Singh,Singh Telecom,Bihar,Darbhanga,semi_urban,Hindi,94XXXXXX54,-89,False,False,treatment
+P0579,Imran Roy,Roy Photocopy Centre,West Bengal,Malda,urban,Bengali,95XXXXXX90,-403,False,False,treatment
+P0580,Asha Jadhav,Jadhav Cyber Cafe,Uttar Pradesh,Bareilly,rural,Hindi,91XXXXXX60,-354,True,False,treatment
+P0581,Ajay Verma,Verma Mobile Point,West Bengal,Malda,urban,Bengali,93XXXXXX31,-119,True,False,treatment
+P0582,Mohan Roy,Roy Digital Seva Kendra,Bihar,Darbhanga,urban,Hindi,95XXXXXX97,-387,True,False,treatment
+P0583,Imran Singh,Singh Cyber Cafe,West Bengal,Bardhaman,rural,Bengali,93XXXXXX40,-375,True,False,treatment
+P0584,Nitin Khan,Khan Cyber Cafe,Madhya Pradesh,Bhopal,rural,Hindi,97XXXXXX77,-584,True,False,treatment
+P0585,Imran Roy,Roy Cyber Cafe,Jharkhand,Dhanbad,rural,Hindi,98XXXXXX93,-513,False,False,treatment
+P0586,Manoj Kumar,Kumar Mobile Point,West Bengal,Malda,urban,Bengali,95XXXXXX57,-838,True,False,treatment
+P0587,Sunita Gupta,Gupta Digital Seva Kendra,West Bengal,Siliguri,urban,Bengali,98XXXXXX86,-659,True,False,treatment
+P0588,Seema Gupta,Gupta General Store,Jharkhand,Hazaribagh,urban,Hindi,98XXXXXX97,-236,True,False,treatment
+P0589,Imran Chauhan,Chauhan General Store,Maharashtra,Nagpur,semi_urban,Marathi,98XXXXXX45,-885,True,False,treatment
+P0590,Arjun Devi,Devi Digital Seva Kendra,Bihar,Muzaffarpur,semi_urban,Hindi,97XXXXXX91,-369,True,False,treatment
+P0591,Joseph Das,Das Mobile Point,Uttar Pradesh,Lucknow,semi_urban,Hindi,95XXXXXX37,-379,True,False,treatment
+P0592,Rakesh Mishra,Mishra Medical Store,Rajasthan,Bikaner,semi_urban,Hindi,97XXXXXX37,-724,False,False,control
+P0593,Geeta Gupta,Gupta Telecom,Rajasthan,Alwar,urban,Hindi,94XXXXXX57,-875,True,False,treatment
+P0594,Lakshmi Sahu,Sahu Kirana Store,West Bengal,Siliguri,semi_urban,Bengali,92XXXXXX67,-144,True,False,control
+P0595,Suresh Mishra,Mishra Cyber Cafe,West Bengal,Bardhaman,rural,Bengali,95XXXXXX69,-852,True,False,treatment
+P0596,Joseph Sharma,Sharma Cyber Cafe,Maharashtra,Nashik,semi_urban,Marathi,91XXXXXX73,-693,True,False,control
+P0597,Kavita Singh,Singh Kirana Store,Jharkhand,Dhanbad,rural,Hindi,96XXXXXX88,-432,False,False,treatment
+P0598,Savita Singh,Singh Medical Store,Maharashtra,Latur,semi_urban,Marathi,91XXXXXX11,-710,True,False,control
+P0599,Meena Sharma,Sharma Kirana Store,Rajasthan,Bikaner,semi_urban,Hindi,98XXXXXX81,-448,True,False,treatment
+P0600,Joseph Khan,Khan Mobile Point,Uttar Pradesh,Lucknow,semi_urban,Hindi,96XXXXXX64,-338,True,False,treatment

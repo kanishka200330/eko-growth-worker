@@ -1,0 +1,44 @@
+==============================================================================
+ AUTONOMOUS MICRO-ENTREPRENEUR GROWTH WORKER  (synthetic data)
+==============================================================================
+Portfolio: 600 retail partners | history: 26 weeks | worker live: 12 weeks
+Randomised hold-out: 20% of partners are never touched (control group)
+Failure injection: stale | LLM provider: chaos
+
+[MONITOR] week 1 portfolio: {'stable': 194, 'growing': 129, 'underperforming': 99, 'declining': 28, 'inactive': 22, 'never_activated': 8}
+
+[DIAGNOSE] P0296: device_issue (confidence 0.97)  evidence: 32% of AePS withdrawals failed biometric check; device complaint open
+[PLAN]     device_troubleshoot via ivr_call | target: weekly earnings from ₹418 to ₹502
+[ACT]      message: Namaste Deepak! 32% of fingerprint withdrawals failed this fortnight. We will call you for a 2-minute device check (clean scanner, update RD service)....
+week  1 2026-12-28 | data 100% | actions 146 | surveys  7 | escalated 20 {'fraud_review': 11, 'grievance': 8, 'approval': 1} | blocked by policy  49 | follow-ups   0 (0 worked)
+
+[DIAGNOSE] P0411: narrow_service_mix (confidence 0.7)  evidence: offers only 1 service(s); earns 47% of tier median
+[PLAN]     cross_sell_training via whatsapp | target: weekly earnings from ₹190 to ₹285
+[ACT]      message: Namaste Imran ji! Aapke paas ki dukaanein money transfer se extra kama rahi hain. 2 minute ka video dekhein aur test transaction karein. Reply STOP to...
+week  2 2027-01-04 | data 100% | actions  14 | surveys  0 | escalated  0  | blocked by policy   0 | follow-ups   0 (0 worked)
+
+[DIAGNOSE] P0082: narrow_service_mix (confidence 0.7)  evidence: offers only 2 service(s); earns 27% of tier median
+[PLAN]     cross_sell_training via whatsapp | target: weekly earnings from ₹86 to ₹128
+[ACT]      message: Namaste Lakshmi! Shops near you earn extra from mobile recharge. Watch this 2-minute video and do a test transaction - most partners start earning fro...
+week  3 2027-01-11 | data 100% | actions  83 | surveys  8 | escalated  2 {'approval': 2} | blocked by policy  52 | follow-ups 123 (35 worked)
+week  4 2027-01-18 | data 100% | actions  53 | surveys  5 | escalated  6 {'grievance': 4, 'approval': 2} | blocked by policy  19 | follow-ups  29 (5 worked)
+week  5 2027-01-25 | data 100% | actions  53 | surveys  2 | escalated  2 {'approval': 2} | blocked by policy  25 | follow-ups  66 (22 worked)
+week  6 2027-02-01 | data 66% | actions   0 | surveys  0 | escalated  0  | blocked by policy  13 | follow-ups   0 (0 worked)
+week  7 2027-02-08 | data 100% | actions  59 | surveys  4 | escalated 21 {'grievance': 4, 'rm_followup': 17} | blocked by policy  40 | follow-ups 103 (44 worked)
+week  8 2027-02-15 | data 100% | actions  12 | surveys  2 | escalated  4 {'rm_followup': 2, 'approval': 2} | blocked by policy   0 | follow-ups   6 (3 worked)
+week  9 2027-02-22 | data 100% | actions  31 | surveys  3 | escalated 17 {'rm_followup': 17} | blocked by policy   8 | follow-ups  47 (17 worked)
+week 10 2027-03-01 | data 100% | actions  13 | surveys  2 | escalated 27 {'grievance': 4, 'rm_followup': 15, 'approval': 8} | blocked by policy   0 | follow-ups  15 (6 worked)
+week 11 2027-03-08 | data 100% | actions  25 | surveys  4 | escalated  8 {'rm_followup': 7, 'approval': 1} | blocked by policy   0 | follow-ups  26 (6 worked)
+week 12 2027-03-15 | data 100% | actions  16 | surveys  2 | escalated 14 {'rm_followup': 14} | blocked by policy   0 | follow-ups  16 (3 worked)
+
+==============================================================================
+ OUTCOME (treatment vs control)
+==============================================================================
+ Earnings change: treatment +11.4% | control +3.3% -> uplift +8.1 pts (₹+144/partner/month)
+ Problem partners recovered: 82% vs 14% | dormant reactivated: 93% vs 8%
+ Guardrail violations: messages over cap 0, after opt-out 0, growth actions on fraud partners 0
+ Failure handling: 20 retries, 35 channel fallbacks, 0 circuit-breaker skips, 22 dead letters
+
+Report: runs/chaos_broken_llm_stale_data/report.html
+Trace:  runs/chaos_broken_llm_stale_data/trace.jsonl
+Memory: runs/chaos_broken_llm_stale_data/worker_memory.sqlite
